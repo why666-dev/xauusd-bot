@@ -54175,3 +54175,332 @@
 2026-12-02 10:05:31,160 [INFO] 📰 News calendar refreshed — 0 events today
 2026-12-02 10:34:23,245 [INFO] 🔄 Session expiring — refreshing...
 2026-12-02 10:34:23,761 [INFO] ✅ Capital.com session created
+2026-12-02 12:42:54,073 [INFO] ✅ Capital.com session created
+2026-12-02 12:42:54,074 [INFO] ✅ Daily risk counters reset
+2026-12-02 12:42:54,075 [INFO] ✅ Weekly risk counters reset
+2026-12-02 12:42:54,075 [INFO] 🔄 Restored open trade: S1_Asian_Breakout BUY @ $3625.09
+2026-12-02 12:42:54,075 [INFO] ✅ State restored from xauusd_state.json (timestamp: 2026-12-02T16:24:45.855735+05:30)
+2026-12-02 12:42:54,434 [INFO] ✅ Reconcile: open trade confirmed on broker — deal still live
+2026-12-02 12:42:54,434 [INFO] ✅ XAUUSDBot initialized — 3 strategies loaded
+2026-12-02 12:42:54,434 [INFO]    S1: Asian Range Breakout | S2: Goldmine | S3: Silver Bullet
+2026-12-02 12:42:54,435 [INFO] 🚀 XAUUSD Bot started — monitoring 3 strategies
+2026-12-02 12:42:54,435 [INFO]    Trading days: Tue/Wed/Thu | Session: 1:30 PM – 1:30 AM IST
+2026-12-02 12:42:54,436 [INFO] EOD watchdog + supervisor started
+2026-12-02 12:42:54,438 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5051
+ * Running on http://10.1.0.103:5051
+2026-12-02 12:42:54,438 [INFO] [33mPress CTRL+C to quit[0m
+2026-12-02 12:42:56,777 [WARNING] News calendar fetch failed: 404 Client Error: Not Found for url: https://api.twelvedata.com/economic_calendar?apikey=7f583a715cb14117826f85541da23fdf&start_date=2026-12-02&end_date=2026-12-02&importance=high — trading allowed
+2026-12-02 12:42:56,778 [INFO] 📰 News calendar refreshed — 0 events today
+2026-12-02 13:18:12,349 [INFO] TP1 hit at $3644.33 — moving SL to breakeven $3625.09
+2026-12-02 13:18:12,684 [ERROR] ❌ PUT /positions/o_cfa9b530-d95e-4a6d-8f50-9f0dcdb1a3c4 failed (attempt 1): 400 Client Error:  for url: https://demo-api-capital.backend-capital.com/api/v1/positions/o_cfa9b530-d95e-4a6d-8f50-9f0dcdb1a3c4
+2026-12-02 13:18:15,005 [ERROR] ❌ PUT /positions/o_cfa9b530-d95e-4a6d-8f50-9f0dcdb1a3c4 failed (attempt 2): 400 Client Error:  for url: https://demo-api-capital.backend-capital.com/api/v1/positions/o_cfa9b530-d95e-4a6d-8f50-9f0dcdb1a3c4
+2026-12-02 13:18:20,311 [ERROR] ❌ PUT /positions/o_cfa9b530-d95e-4a6d-8f50-9f0dcdb1a3c4 failed (attempt 3): 400 Client Error:  for url: https://demo-api-capital.backend-capital.com/api/v1/positions/o_cfa9b530-d95e-4a6d-8f50-9f0dcdb1a3c4
+2026-12-02 13:18:35,641 [ERROR] ❌ PUT /positions/o_cfa9b530-d95e-4a6d-8f50-9f0dcdb1a3c4 failed (attempt 4): 400 Client Error:  for url: https://demo-api-capital.backend-capital.com/api/v1/positions/o_cfa9b530-d95e-4a6d-8f50-9f0dcdb1a3c4
+2026-12-02 13:18:35,641 [ERROR] ❌ PUT /positions/o_cfa9b530-d95e-4a6d-8f50-9f0dcdb1a3c4 failed after 4 attempts — skipping
+2026-12-02 13:18:35,642 [WARNING] ⚠️ Breakeven SL API call failed — SL stays at $3612.51
+2026-12-02 13:32:04,632 [INFO] Trade recorded | PnL=$24144.95 | Daily=1 | Daily PnL=$24144.95
+2026-12-02 13:32:04,876 [INFO] Excel ✅ S1_Asian_Breakout BUY | net=$24144.95 | result=WIN
+2026-12-02 13:32:04,877 [INFO] 📊 TRADE CLOSED | S1_Asian_Breakout BUY | Exit=$3649.23 | PnL=$24144.95 | WIN
+2026-12-02 13:33:07,215 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 13:34:09,409 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 13:35:11,575 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 13:36:13,743 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 13:37:15,943 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 13:38:18,169 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 13:39:20,424 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 13:40:22,635 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 13:41:24,829 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 13:42:26,962 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 13:42:57,456 [WARNING] News calendar fetch failed: 404 Client Error: Not Found for url: https://api.twelvedata.com/economic_calendar?apikey=7f583a715cb14117826f85541da23fdf&start_date=2026-12-02&end_date=2026-12-02&importance=high — trading allowed
+2026-12-02 13:42:57,457 [INFO] 📰 News calendar refreshed — 0 events today
+2026-12-02 13:43:29,370 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 13:44:31,563 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 13:45:33,792 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 13:46:35,949 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 13:47:38,132 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 13:48:40,350 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 13:49:42,546 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 13:50:44,747 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 13:51:46,949 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 13:52:49,188 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 13:53:51,407 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 13:54:53,764 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 13:55:55,950 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 13:56:58,181 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 13:58:00,379 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 13:59:02,584 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 14:00:04,807 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 14:01:07,050 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 14:02:09,242 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 14:03:11,433 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 14:04:13,644 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 14:05:15,831 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 14:06:18,036 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 14:07:20,216 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 14:08:22,407 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 14:09:24,572 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 14:10:26,783 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 14:11:29,007 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 14:12:31,239 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 14:13:33,429 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 14:14:35,590 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 14:15:37,805 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 14:16:40,015 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 14:17:42,220 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 14:18:44,430 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 14:19:46,667 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 14:20:48,868 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 14:21:51,033 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 14:22:53,264 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 14:23:55,720 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 14:24:57,911 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 14:26:00,068 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 14:27:02,241 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 14:28:04,446 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 14:29:06,829 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 14:30:09,021 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 14:31:11,183 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 14:32:13,484 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 14:33:15,673 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 14:34:17,858 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 14:35:20,064 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 14:36:22,292 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 14:37:24,501 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 14:38:26,707 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 14:39:28,906 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 14:40:31,129 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 14:41:33,336 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 14:42:35,528 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 14:42:59,895 [WARNING] News calendar fetch failed: 404 Client Error: Not Found for url: https://api.twelvedata.com/economic_calendar?apikey=7f583a715cb14117826f85541da23fdf&start_date=2026-12-02&end_date=2026-12-02&importance=high — trading allowed
+2026-12-02 14:42:59,897 [INFO] 📰 News calendar refreshed — 0 events today
+2026-12-02 14:43:37,736 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 14:44:39,935 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 14:45:42,156 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 14:46:44,379 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 14:47:46,607 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 14:48:48,864 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 14:49:51,082 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 14:50:53,320 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 14:51:55,607 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 14:52:57,846 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 14:54:00,027 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 14:55:02,238 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 14:56:04,609 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 14:57:06,924 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 14:58:09,117 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 14:59:11,297 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 15:00:13,553 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 15:01:16,149 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 15:02:18,367 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 15:03:20,595 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 15:04:22,875 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 15:05:25,090 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 15:06:27,285 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 15:07:29,479 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 15:08:31,706 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 15:09:33,905 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 15:10:36,118 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 15:11:38,312 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 15:12:40,533 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 15:13:42,746 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 15:14:44,955 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 15:15:47,167 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 15:16:49,457 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 15:17:51,677 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 15:18:54,060 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 15:19:56,259 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 15:20:58,464 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 15:22:00,664 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 15:23:02,849 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 15:24:05,048 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 15:25:07,452 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 15:26:09,662 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 15:27:11,847 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 15:28:14,078 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 15:29:16,293 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 15:30:18,512 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 15:31:20,698 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 15:32:22,875 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 15:33:25,090 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 15:34:27,294 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 15:35:29,495 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 15:36:31,697 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 15:37:33,884 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 15:38:36,065 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 15:39:38,286 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 15:40:40,495 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 15:41:42,715 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 15:42:44,924 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 15:43:01,780 [WARNING] News calendar fetch failed: 404 Client Error: Not Found for url: https://api.twelvedata.com/economic_calendar?apikey=7f583a715cb14117826f85541da23fdf&start_date=2026-12-02&end_date=2026-12-02&importance=high — trading allowed
+2026-12-02 15:43:01,781 [INFO] 📰 News calendar refreshed — 0 events today
+2026-12-02 15:43:47,136 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 15:44:49,366 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 15:45:51,580 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 15:46:54,038 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 15:47:56,269 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 15:48:58,657 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 15:50:00,860 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 15:51:03,035 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 15:52:05,290 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 15:53:07,523 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 15:54:09,731 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 15:55:11,938 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 15:56:14,127 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 15:57:16,387 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 15:58:18,554 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 15:59:20,760 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 16:00:23,054 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 16:01:25,258 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 16:02:27,497 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 16:03:29,709 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 16:04:31,908 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 16:05:34,135 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 16:06:36,353 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 16:07:38,574 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 16:08:40,800 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 16:09:43,017 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 16:10:45,212 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 16:11:47,385 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 16:12:49,587 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 16:13:51,794 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 16:14:54,157 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 16:15:56,380 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 16:16:58,650 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 16:18:00,847 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 16:19:03,042 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 16:20:05,303 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 16:21:07,640 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 16:22:09,842 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 16:23:12,044 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 16:24:14,240 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 16:25:16,522 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 16:26:18,746 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 16:27:20,958 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 16:28:23,170 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 16:29:25,362 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 16:30:27,583 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 16:31:29,787 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 16:32:31,959 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 16:33:34,147 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 16:34:36,310 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 16:35:38,539 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 16:36:40,742 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 16:37:42,958 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 16:38:45,159 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 16:39:47,355 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 16:40:49,611 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 16:41:51,790 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 16:42:55,077 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 16:43:04,271 [WARNING] News calendar fetch failed: 404 Client Error: Not Found for url: https://api.twelvedata.com/economic_calendar?apikey=7f583a715cb14117826f85541da23fdf&start_date=2026-12-02&end_date=2026-12-02&importance=high — trading allowed
+2026-12-02 16:43:04,272 [INFO] 📰 News calendar refreshed — 0 events today
+2026-12-02 16:43:57,277 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 16:44:59,485 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 16:46:01,678 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 16:47:03,875 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 16:48:06,108 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 16:49:08,393 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 16:50:10,595 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 16:51:12,796 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 16:52:16,272 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 16:53:18,567 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 16:54:20,750 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 16:55:22,978 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 16:56:25,201 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 16:57:27,413 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 16:58:29,643 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 16:59:31,832 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 17:00:34,032 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 17:01:36,284 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 17:02:38,466 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 17:03:40,659 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 17:04:42,895 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 17:05:45,123 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 17:06:47,355 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 17:07:49,596 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 17:08:51,837 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 17:09:54,105 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 17:10:56,329 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 17:11:58,539 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 17:13:00,771 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 17:14:02,991 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 17:15:05,211 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 17:16:07,474 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 17:17:09,712 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 17:18:11,866 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 17:19:14,109 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 17:20:16,336 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 17:21:18,549 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 17:22:20,796 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 17:23:23,011 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 17:24:25,217 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 17:25:27,722 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 17:26:29,955 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 17:27:32,191 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 17:28:34,397 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 17:29:36,655 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 17:30:38,897 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 17:31:41,101 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 17:32:43,298 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 17:33:45,546 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 17:34:47,781 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 17:35:49,994 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 17:36:52,247 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 17:37:54,492 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 17:38:56,705 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 17:39:58,884 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 17:41:01,107 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 17:42:03,368 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 17:43:05,411 [WARNING] News calendar fetch failed: 404 Client Error: Not Found for url: https://api.twelvedata.com/economic_calendar?apikey=7f583a715cb14117826f85541da23fdf&start_date=2026-12-02&end_date=2026-12-02&importance=high — trading allowed
+2026-12-02 17:43:05,412 [INFO] 📰 News calendar refreshed — 0 events today
+2026-12-02 17:43:05,786 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 17:44:08,095 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 17:45:10,323 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 17:46:12,563 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 17:47:14,753 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 17:48:16,942 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 17:49:19,167 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 17:50:21,404 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 17:51:23,631 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 17:52:25,865 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 17:53:28,077 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 17:54:30,296 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 17:55:32,503 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 17:56:34,709 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 17:57:36,939 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 17:58:39,152 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 17:59:41,359 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 18:00:43,569 [INFO] S1: Asian range built | High=3620.15 Low=3571.67 Range=$48.48
+2026-12-02 18:01:45,783 [INFO] S1: Asian range built | High=3654.64 Low=3571.67 Range=$82.97
+2026-12-02 18:02:48,002 [INFO] S1: Asian range built | High=3654.64 Low=3571.67 Range=$82.97
+2026-12-02 18:03:50,225 [INFO] S1: Asian range built | High=3654.64 Low=3571.67 Range=$82.97
+2026-12-02 18:04:52,478 [INFO] S1: Asian range built | High=3654.64 Low=3571.67 Range=$82.97
+2026-12-02 18:05:54,872 [INFO] S1: Asian range built | High=3654.64 Low=3571.67 Range=$82.97
+2026-12-02 18:06:57,118 [INFO] S1: Asian range built | High=3655.33 Low=3571.67 Range=$83.66
+2026-12-02 18:07:59,295 [INFO] S1: Asian range built | High=3655.33 Low=3571.67 Range=$83.66
+2026-12-02 18:09:01,506 [INFO] S1: Asian range built | High=3655.33 Low=3571.67 Range=$83.66
+2026-12-02 18:10:06,408 [INFO] S1: Asian range built | High=3655.33 Low=3571.67 Range=$83.66
+2026-12-02 18:11:08,665 [INFO] S1: Asian range built | High=3655.33 Low=3571.67 Range=$83.66
+2026-12-02 18:11:54,171 [INFO] 🔄 Session expiring — refreshing...
+2026-12-02 18:11:54,589 [INFO] ✅ Capital.com session created
+2026-12-02 18:12:10,888 [INFO] S1: Asian range built | High=3655.81 Low=3571.67 Range=$84.14
+2026-12-02 18:13:13,100 [INFO] S1: Asian range built | High=3655.81 Low=3571.67 Range=$84.14
+2026-12-02 18:14:15,376 [INFO] S1: Asian range built | High=3655.81 Low=3571.67 Range=$84.14
+2026-12-02 18:15:17,588 [INFO] S1: Asian range built | High=3655.81 Low=3571.67 Range=$84.14
+2026-12-02 18:16:19,739 [INFO] S1: Asian range built | High=3655.81 Low=3571.67 Range=$84.14
+2026-12-02 18:17:21,936 [INFO] S1: Asian range built | High=3655.81 Low=3571.67 Range=$84.14
+2026-12-02 18:18:24,111 [INFO] S1: Asian range built | High=3655.81 Low=3571.67 Range=$84.14
+2026-12-02 18:19:26,329 [INFO] S1: Asian range built | High=3655.81 Low=3571.67 Range=$84.14
+2026-12-02 18:20:28,514 [INFO] S1: Asian range built | High=3655.81 Low=3571.67 Range=$84.14
+2026-12-02 18:21:30,729 [INFO] S1: Asian range built | High=3655.81 Low=3571.67 Range=$84.14
+2026-12-02 18:22:33,029 [INFO] S1: Asian range built | High=3655.81 Low=3571.67 Range=$84.14
+2026-12-02 18:23:35,264 [INFO] S1: Asian range built | High=3655.81 Low=3571.67 Range=$84.14
+2026-12-02 18:24:37,464 [INFO] S1: Asian range built | High=3655.81 Low=3571.67 Range=$84.14
+2026-12-02 18:25:39,700 [INFO] S1: Asian range built | High=3655.81 Low=3571.67 Range=$84.14
+2026-12-02 18:26:41,955 [INFO] S1: Asian range built | High=3655.81 Low=3571.67 Range=$84.14
+2026-12-02 18:27:44,163 [INFO] S1: Asian range built | High=3655.81 Low=3571.67 Range=$84.14
+2026-12-02 18:28:46,376 [INFO] S1: Asian range built | High=3655.81 Low=3571.67 Range=$84.14
+2026-12-02 18:29:48,578 [INFO] S1: Asian range built | High=3655.81 Low=3571.67 Range=$84.14
+2026-12-02 18:30:50,776 [INFO] S1: Asian range built | High=3655.81 Low=3571.67 Range=$84.14
+2026-12-02 18:31:52,995 [INFO] S1: Asian range built | High=3655.81 Low=3571.67 Range=$84.14
