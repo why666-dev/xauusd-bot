@@ -55977,3 +55977,239 @@
 2026-12-10 04:38:09,647 [INFO] ⏸ Skipping: Dead zone (10:08 IST) — low liquidity
 2026-12-10 04:39:12,426 [INFO] ⏸ Skipping: Dead zone (10:09 IST) — low liquidity
 2026-12-10 04:40:15,221 [INFO] ⏸ Skipping: Dead zone (10:10 IST) — low liquidity
+2026-12-10 05:17:59,444 [ERROR] ❌ Session creation failed (attempt 1): 429 Client Error:  for url: https://demo-api-capital.backend-capital.com/api/v1/session
+2026-12-10 05:17:59,444 [INFO]    Retrying in 2s...
+2026-12-10 05:18:01,881 [INFO] ✅ Capital.com session created
+2026-12-10 05:18:01,882 [INFO] ✅ Daily risk counters reset
+2026-12-10 05:18:01,882 [INFO] ✅ Weekly risk counters reset
+2026-12-10 05:18:01,883 [INFO] ✅ State restored from xauusd_state.json (timestamp: 2026-12-10T10:10:15.226719+05:30)
+2026-12-10 05:18:01,883 [INFO] ✅ XAUUSDBot initialized — 3 strategies loaded
+2026-12-10 05:18:01,883 [INFO]    S1: Asian Range Breakout | S2: Goldmine | S3: Silver Bullet
+2026-12-10 05:18:01,883 [INFO] 🚀 XAUUSD Bot started — monitoring 3 strategies
+2026-12-10 05:18:01,884 [INFO]    Trading days: Tue/Wed/Thu | Session: 1:30 PM – 1:30 AM IST
+2026-12-10 05:18:01,884 [INFO] EOD watchdog + supervisor started
+2026-12-10 05:18:01,887 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5051
+ * Running on http://10.1.0.107:5051
+2026-12-10 05:18:01,887 [INFO] [33mPress CTRL+C to quit[0m
+2026-12-10 05:18:03,634 [WARNING] News calendar fetch failed: 404 Client Error: Not Found for url: https://api.twelvedata.com/economic_calendar?apikey=7f583a715cb14117826f85541da23fdf&start_date=2026-12-10&end_date=2026-12-10&importance=high — trading allowed
+2026-12-10 05:18:03,635 [INFO] 📰 News calendar refreshed — 0 events today
+2026-12-10 05:18:03,902 [INFO] ⏸ Skipping: Dead zone (10:48 IST) — low liquidity
+2026-12-10 05:19:05,791 [INFO] ⏸ Skipping: Dead zone (10:49 IST) — low liquidity
+2026-12-10 05:20:07,835 [INFO] ⏸ Skipping: Dead zone (10:50 IST) — low liquidity
+2026-12-10 05:21:09,789 [INFO] ⏸ Skipping: Dead zone (10:51 IST) — low liquidity
+2026-12-10 05:22:11,687 [INFO] ⏸ Skipping: Dead zone (10:52 IST) — low liquidity
+2026-12-10 05:23:13,603 [INFO] ⏸ Skipping: Dead zone (10:53 IST) — low liquidity
+2026-12-10 05:24:15,491 [INFO] ⏸ Skipping: Dead zone (10:54 IST) — low liquidity
+2026-12-10 05:25:17,537 [INFO] ⏸ Skipping: Dead zone (10:55 IST) — low liquidity
+2026-12-10 05:26:19,439 [INFO] ⏸ Skipping: Dead zone (10:56 IST) — low liquidity
+2026-12-10 05:27:21,303 [INFO] ⏸ Skipping: Dead zone (10:57 IST) — low liquidity
+2026-12-10 05:28:23,211 [INFO] ⏸ Skipping: Dead zone (10:58 IST) — low liquidity
+2026-12-10 05:29:25,187 [INFO] ⏸ Skipping: Dead zone (10:59 IST) — low liquidity
+2026-12-10 05:30:27,086 [INFO] ⏸ Skipping: Dead zone (11:00 IST) — low liquidity
+2026-12-10 05:31:28,971 [INFO] ⏸ Skipping: Dead zone (11:01 IST) — low liquidity
+2026-12-10 05:32:30,878 [INFO] ⏸ Skipping: Dead zone (11:02 IST) — low liquidity
+2026-12-10 05:33:32,856 [INFO] ⏸ Skipping: Dead zone (11:03 IST) — low liquidity
+2026-12-10 05:34:34,736 [INFO] ⏸ Skipping: Dead zone (11:04 IST) — low liquidity
+2026-12-10 05:35:36,620 [INFO] ⏸ Skipping: Dead zone (11:05 IST) — low liquidity
+2026-12-10 05:36:38,505 [INFO] ⏸ Skipping: Dead zone (11:06 IST) — low liquidity
+2026-12-10 05:37:40,421 [INFO] ⏸ Skipping: Dead zone (11:07 IST) — low liquidity
+2026-12-10 05:38:42,343 [INFO] ⏸ Skipping: Dead zone (11:08 IST) — low liquidity
+2026-12-10 05:39:44,242 [INFO] ⏸ Skipping: Dead zone (11:09 IST) — low liquidity
+2026-12-10 05:40:46,136 [INFO] ⏸ Skipping: Dead zone (11:10 IST) — low liquidity
+2026-12-10 05:41:48,032 [INFO] ⏸ Skipping: Dead zone (11:11 IST) — low liquidity
+2026-12-10 05:42:49,888 [INFO] ⏸ Skipping: Dead zone (11:12 IST) — low liquidity
+2026-12-10 05:43:51,723 [INFO] ⏸ Skipping: Dead zone (11:13 IST) — low liquidity
+2026-12-10 05:44:53,658 [INFO] ⏸ Skipping: Dead zone (11:14 IST) — low liquidity
+2026-12-10 05:45:55,552 [INFO] ⏸ Skipping: Dead zone (11:15 IST) — low liquidity
+2026-12-10 05:46:57,426 [INFO] ⏸ Skipping: Dead zone (11:16 IST) — low liquidity
+2026-12-10 05:47:59,303 [INFO] ⏸ Skipping: Dead zone (11:17 IST) — low liquidity
+2026-12-10 05:49:01,176 [INFO] ⏸ Skipping: Dead zone (11:19 IST) — low liquidity
+2026-12-10 05:50:03,182 [INFO] ⏸ Skipping: Dead zone (11:20 IST) — low liquidity
+2026-12-10 05:51:05,068 [INFO] ⏸ Skipping: Dead zone (11:21 IST) — low liquidity
+2026-12-10 05:52:07,117 [INFO] ⏸ Skipping: Dead zone (11:22 IST) — low liquidity
+2026-12-10 05:53:08,989 [INFO] ⏸ Skipping: Dead zone (11:23 IST) — low liquidity
+2026-12-10 05:54:10,840 [INFO] ⏸ Skipping: Dead zone (11:24 IST) — low liquidity
+2026-12-10 05:55:12,713 [INFO] ⏸ Skipping: Dead zone (11:25 IST) — low liquidity
+2026-12-10 05:56:14,575 [INFO] ⏸ Skipping: Dead zone (11:26 IST) — low liquidity
+2026-12-10 05:57:16,520 [INFO] ⏸ Skipping: Dead zone (11:27 IST) — low liquidity
+2026-12-10 05:58:18,424 [INFO] ⏸ Skipping: Dead zone (11:28 IST) — low liquidity
+2026-12-10 05:59:20,305 [INFO] ⏸ Skipping: Dead zone (11:29 IST) — low liquidity
+2026-12-10 06:00:22,234 [INFO] ⏸ Skipping: Dead zone (11:30 IST) — low liquidity
+2026-12-10 06:01:24,239 [INFO] ⏸ Skipping: Dead zone (11:31 IST) — low liquidity
+2026-12-10 06:02:26,148 [INFO] ⏸ Skipping: Dead zone (11:32 IST) — low liquidity
+2026-12-10 06:03:28,036 [INFO] ⏸ Skipping: Dead zone (11:33 IST) — low liquidity
+2026-12-10 06:04:29,912 [INFO] ⏸ Skipping: Dead zone (11:34 IST) — low liquidity
+2026-12-10 06:05:31,837 [INFO] ⏸ Skipping: Dead zone (11:35 IST) — low liquidity
+2026-12-10 06:06:33,752 [INFO] ⏸ Skipping: Dead zone (11:36 IST) — low liquidity
+2026-12-10 06:07:35,643 [INFO] ⏸ Skipping: Dead zone (11:37 IST) — low liquidity
+2026-12-10 06:08:37,526 [INFO] ⏸ Skipping: Dead zone (11:38 IST) — low liquidity
+2026-12-10 06:09:39,419 [INFO] ⏸ Skipping: Dead zone (11:39 IST) — low liquidity
+2026-12-10 06:10:41,291 [INFO] ⏸ Skipping: Dead zone (11:40 IST) — low liquidity
+2026-12-10 06:11:43,159 [INFO] ⏸ Skipping: Dead zone (11:41 IST) — low liquidity
+2026-12-10 06:12:45,043 [INFO] ⏸ Skipping: Dead zone (11:42 IST) — low liquidity
+2026-12-10 06:13:46,932 [INFO] ⏸ Skipping: Dead zone (11:43 IST) — low liquidity
+2026-12-10 06:14:48,835 [INFO] ⏸ Skipping: Dead zone (11:44 IST) — low liquidity
+2026-12-10 06:15:50,706 [INFO] ⏸ Skipping: Dead zone (11:45 IST) — low liquidity
+2026-12-10 06:16:52,569 [INFO] ⏸ Skipping: Dead zone (11:46 IST) — low liquidity
+2026-12-10 06:17:54,534 [INFO] ⏸ Skipping: Dead zone (11:47 IST) — low liquidity
+2026-12-10 06:18:03,936 [WARNING] News calendar fetch failed: 404 Client Error: Not Found for url: https://api.twelvedata.com/economic_calendar?apikey=7f583a715cb14117826f85541da23fdf&start_date=2026-12-10&end_date=2026-12-10&importance=high — trading allowed
+2026-12-10 06:18:03,936 [INFO] 📰 News calendar refreshed — 0 events today
+2026-12-10 06:18:56,434 [INFO] ⏸ Skipping: Dead zone (11:48 IST) — low liquidity
+2026-12-10 06:19:58,303 [INFO] ⏸ Skipping: Dead zone (11:49 IST) — low liquidity
+2026-12-10 06:21:00,184 [INFO] ⏸ Skipping: Dead zone (11:50 IST) — low liquidity
+2026-12-10 06:22:02,141 [INFO] ⏸ Skipping: Dead zone (11:52 IST) — low liquidity
+2026-12-10 06:23:04,029 [INFO] ⏸ Skipping: Dead zone (11:53 IST) — low liquidity
+2026-12-10 06:24:06,039 [INFO] ⏸ Skipping: Dead zone (11:54 IST) — low liquidity
+2026-12-10 06:25:07,927 [INFO] ⏸ Skipping: Dead zone (11:55 IST) — low liquidity
+2026-12-10 06:26:09,848 [INFO] ⏸ Skipping: Dead zone (11:56 IST) — low liquidity
+2026-12-10 06:27:11,719 [INFO] ⏸ Skipping: Dead zone (11:57 IST) — low liquidity
+2026-12-10 06:28:13,608 [INFO] ⏸ Skipping: Dead zone (11:58 IST) — low liquidity
+2026-12-10 06:29:15,508 [INFO] ⏸ Skipping: Dead zone (11:59 IST) — low liquidity
+2026-12-10 06:30:17,419 [INFO] ⏸ Skipping: Dead zone (12:00 IST) — low liquidity
+2026-12-10 06:31:19,287 [INFO] ⏸ Skipping: Dead zone (12:01 IST) — low liquidity
+2026-12-10 06:32:21,192 [INFO] ⏸ Skipping: Dead zone (12:02 IST) — low liquidity
+2026-12-10 06:33:23,106 [INFO] ⏸ Skipping: Dead zone (12:03 IST) — low liquidity
+2026-12-10 06:34:24,981 [INFO] ⏸ Skipping: Dead zone (12:04 IST) — low liquidity
+2026-12-10 06:35:26,883 [INFO] ⏸ Skipping: Dead zone (12:05 IST) — low liquidity
+2026-12-10 06:36:28,792 [INFO] ⏸ Skipping: Dead zone (12:06 IST) — low liquidity
+2026-12-10 06:37:30,681 [INFO] ⏸ Skipping: Dead zone (12:07 IST) — low liquidity
+2026-12-10 06:38:32,619 [INFO] ⏸ Skipping: Dead zone (12:08 IST) — low liquidity
+2026-12-10 06:39:34,506 [INFO] ⏸ Skipping: Dead zone (12:09 IST) — low liquidity
+2026-12-10 06:40:36,398 [INFO] ⏸ Skipping: Dead zone (12:10 IST) — low liquidity
+2026-12-10 06:41:38,486 [INFO] ⏸ Skipping: Dead zone (12:11 IST) — low liquidity
+2026-12-10 06:42:40,339 [INFO] ⏸ Skipping: Dead zone (12:12 IST) — low liquidity
+2026-12-10 06:43:42,209 [INFO] ⏸ Skipping: Dead zone (12:13 IST) — low liquidity
+2026-12-10 06:44:44,095 [INFO] ⏸ Skipping: Dead zone (12:14 IST) — low liquidity
+2026-12-10 06:45:46,170 [INFO] ⏸ Skipping: Dead zone (12:15 IST) — low liquidity
+2026-12-10 06:46:48,111 [INFO] ⏸ Skipping: Dead zone (12:16 IST) — low liquidity
+2026-12-10 06:47:49,960 [INFO] ⏸ Skipping: Dead zone (12:17 IST) — low liquidity
+2026-12-10 06:48:51,827 [INFO] ⏸ Skipping: Dead zone (12:18 IST) — low liquidity
+2026-12-10 06:49:53,797 [INFO] ⏸ Skipping: Dead zone (12:19 IST) — low liquidity
+2026-12-10 06:50:55,692 [INFO] ⏸ Skipping: Dead zone (12:20 IST) — low liquidity
+2026-12-10 06:51:57,579 [INFO] ⏸ Skipping: Dead zone (12:21 IST) — low liquidity
+2026-12-10 06:52:59,460 [INFO] ⏸ Skipping: Dead zone (12:22 IST) — low liquidity
+2026-12-10 06:54:01,370 [INFO] ⏸ Skipping: Dead zone (12:24 IST) — low liquidity
+2026-12-10 06:55:03,300 [INFO] ⏸ Skipping: Dead zone (12:25 IST) — low liquidity
+2026-12-10 06:56:05,157 [INFO] ⏸ Skipping: Dead zone (12:26 IST) — low liquidity
+2026-12-10 06:57:07,179 [INFO] ⏸ Skipping: Dead zone (12:27 IST) — low liquidity
+2026-12-10 06:58:09,070 [INFO] ⏸ Skipping: Dead zone (12:28 IST) — low liquidity
+2026-12-10 06:59:10,964 [INFO] ⏸ Skipping: Dead zone (12:29 IST) — low liquidity
+2026-12-10 07:00:12,897 [INFO] ⏸ Skipping: Dead zone (12:30 IST) — low liquidity
+2026-12-10 07:01:14,789 [INFO] ⏸ Skipping: Dead zone (12:31 IST) — low liquidity
+2026-12-10 07:02:16,722 [INFO] ⏸ Skipping: Dead zone (12:32 IST) — low liquidity
+2026-12-10 07:03:18,611 [INFO] ⏸ Skipping: Dead zone (12:33 IST) — low liquidity
+2026-12-10 07:04:20,475 [INFO] ⏸ Skipping: Dead zone (12:34 IST) — low liquidity
+2026-12-10 07:05:22,383 [INFO] ⏸ Skipping: Dead zone (12:35 IST) — low liquidity
+2026-12-10 07:06:24,251 [INFO] ⏸ Skipping: Dead zone (12:36 IST) — low liquidity
+2026-12-10 07:07:26,128 [INFO] ⏸ Skipping: Dead zone (12:37 IST) — low liquidity
+2026-12-10 07:08:28,035 [INFO] ⏸ Skipping: Dead zone (12:38 IST) — low liquidity
+2026-12-10 07:09:29,940 [INFO] ⏸ Skipping: Dead zone (12:39 IST) — low liquidity
+2026-12-10 07:10:31,847 [INFO] ⏸ Skipping: Dead zone (12:40 IST) — low liquidity
+2026-12-10 07:11:33,703 [INFO] ⏸ Skipping: Dead zone (12:41 IST) — low liquidity
+2026-12-10 07:12:35,631 [INFO] ⏸ Skipping: Dead zone (12:42 IST) — low liquidity
+2026-12-10 07:13:37,527 [INFO] ⏸ Skipping: Dead zone (12:43 IST) — low liquidity
+2026-12-10 07:14:39,445 [INFO] ⏸ Skipping: Dead zone (12:44 IST) — low liquidity
+2026-12-10 07:15:41,378 [INFO] ⏸ Skipping: Dead zone (12:45 IST) — low liquidity
+2026-12-10 07:16:43,241 [INFO] ⏸ Skipping: Dead zone (12:46 IST) — low liquidity
+2026-12-10 07:17:45,169 [INFO] ⏸ Skipping: Dead zone (12:47 IST) — low liquidity
+2026-12-10 07:18:04,467 [WARNING] News calendar fetch failed: 404 Client Error: Not Found for url: https://api.twelvedata.com/economic_calendar?apikey=7f583a715cb14117826f85541da23fdf&start_date=2026-12-10&end_date=2026-12-10&importance=high — trading allowed
+2026-12-10 07:18:04,468 [INFO] 📰 News calendar refreshed — 0 events today
+2026-12-10 07:18:47,105 [INFO] ⏸ Skipping: Dead zone (12:48 IST) — low liquidity
+2026-12-10 07:19:49,055 [INFO] ⏸ Skipping: Dead zone (12:49 IST) — low liquidity
+2026-12-10 07:20:50,968 [INFO] ⏸ Skipping: Dead zone (12:50 IST) — low liquidity
+2026-12-10 07:21:53,071 [INFO] ⏸ Skipping: Dead zone (12:51 IST) — low liquidity
+2026-12-10 07:22:55,000 [INFO] ⏸ Skipping: Dead zone (12:52 IST) — low liquidity
+2026-12-10 07:23:56,900 [INFO] ⏸ Skipping: Dead zone (12:53 IST) — low liquidity
+2026-12-10 07:24:58,798 [INFO] ⏸ Skipping: Dead zone (12:54 IST) — low liquidity
+2026-12-10 07:26:00,794 [INFO] ⏸ Skipping: Dead zone (12:56 IST) — low liquidity
+2026-12-10 07:27:02,693 [INFO] ⏸ Skipping: Dead zone (12:57 IST) — low liquidity
+2026-12-10 07:28:04,591 [INFO] ⏸ Skipping: Dead zone (12:58 IST) — low liquidity
+2026-12-10 07:29:06,649 [INFO] ⏸ Skipping: Dead zone (12:59 IST) — low liquidity
+2026-12-10 07:30:08,640 [INFO] ⏸ Skipping: Dead zone (13:00 IST) — low liquidity
+2026-12-10 07:31:10,528 [INFO] ⏸ Skipping: Dead zone (13:01 IST) — low liquidity
+2026-12-10 07:32:12,383 [INFO] ⏸ Skipping: Dead zone (13:02 IST) — low liquidity
+2026-12-10 07:33:14,295 [INFO] ⏸ Skipping: Dead zone (13:03 IST) — low liquidity
+2026-12-10 07:34:16,212 [INFO] ⏸ Skipping: Dead zone (13:04 IST) — low liquidity
+2026-12-10 07:35:18,164 [INFO] ⏸ Skipping: Dead zone (13:05 IST) — low liquidity
+2026-12-10 07:36:20,068 [INFO] ⏸ Skipping: Dead zone (13:06 IST) — low liquidity
+2026-12-10 07:37:22,034 [INFO] ⏸ Skipping: Dead zone (13:07 IST) — low liquidity
+2026-12-10 07:38:23,936 [INFO] ⏸ Skipping: Dead zone (13:08 IST) — low liquidity
+2026-12-10 07:39:25,862 [INFO] ⏸ Skipping: Dead zone (13:09 IST) — low liquidity
+2026-12-10 07:40:27,754 [INFO] ⏸ Skipping: Dead zone (13:10 IST) — low liquidity
+2026-12-10 07:41:29,678 [INFO] ⏸ Skipping: Dead zone (13:11 IST) — low liquidity
+2026-12-10 07:42:31,556 [INFO] ⏸ Skipping: Dead zone (13:12 IST) — low liquidity
+2026-12-10 07:43:33,468 [INFO] ⏸ Skipping: Dead zone (13:13 IST) — low liquidity
+2026-12-10 07:44:35,362 [INFO] ⏸ Skipping: Dead zone (13:14 IST) — low liquidity
+2026-12-10 07:45:37,283 [INFO] ⏸ Skipping: Dead zone (13:15 IST) — low liquidity
+2026-12-10 07:46:39,181 [INFO] ⏸ Skipping: Dead zone (13:16 IST) — low liquidity
+2026-12-10 07:47:41,074 [INFO] ⏸ Skipping: Dead zone (13:17 IST) — low liquidity
+2026-12-10 07:48:42,994 [INFO] ⏸ Skipping: Dead zone (13:18 IST) — low liquidity
+2026-12-10 07:49:44,884 [INFO] ⏸ Skipping: Dead zone (13:19 IST) — low liquidity
+2026-12-10 07:50:46,882 [INFO] ⏸ Skipping: Dead zone (13:20 IST) — low liquidity
+2026-12-10 07:51:48,820 [INFO] ⏸ Skipping: Dead zone (13:21 IST) — low liquidity
+2026-12-10 07:52:50,687 [INFO] ⏸ Skipping: Dead zone (13:22 IST) — low liquidity
+2026-12-10 07:53:52,662 [INFO] ⏸ Skipping: Dead zone (13:23 IST) — low liquidity
+2026-12-10 07:54:54,590 [INFO] ⏸ Skipping: Dead zone (13:24 IST) — low liquidity
+2026-12-10 07:55:56,490 [INFO] ⏸ Skipping: Dead zone (13:25 IST) — low liquidity
+2026-12-10 07:56:58,421 [INFO] ⏸ Skipping: Dead zone (13:26 IST) — low liquidity
+2026-12-10 07:58:00,299 [INFO] ⏸ Skipping: Dead zone (13:28 IST) — low liquidity
+2026-12-10 07:59:02,246 [INFO] ⏸ Skipping: Dead zone (13:29 IST) — low liquidity
+2026-12-10 08:00:04,141 [INFO] S1: Asian range built | High=3854.39 Low=3717.74 Range=$136.65
+2026-12-10 08:01:06,101 [INFO] S1: Asian range built | High=3854.39 Low=3717.74 Range=$136.65
+2026-12-10 08:02:08,320 [INFO] S1: Asian range built | High=3854.39 Low=3717.74 Range=$136.65
+2026-12-10 08:03:10,189 [INFO] S1: Asian range built | High=3854.39 Low=3717.74 Range=$136.65
+2026-12-10 08:04:12,075 [INFO] S1: Asian range built | High=3854.39 Low=3717.74 Range=$136.65
+2026-12-10 08:05:13,979 [INFO] S1: Asian range built | High=3854.39 Low=3717.74 Range=$136.65
+2026-12-10 08:06:15,993 [INFO] S1: Asian range built | High=3854.39 Low=3717.74 Range=$136.65
+2026-12-10 08:07:17,893 [INFO] S1: Asian range built | High=3854.39 Low=3717.74 Range=$136.65
+2026-12-10 08:08:19,784 [INFO] S1: Asian range built | High=3854.39 Low=3717.74 Range=$136.65
+2026-12-10 08:09:21,678 [INFO] S1: Asian range built | High=3854.39 Low=3717.74 Range=$136.65
+2026-12-10 08:10:23,702 [INFO] S1: Asian range built | High=3854.39 Low=3717.74 Range=$136.65
+2026-12-10 08:11:25,590 [INFO] S1: Asian range built | High=3854.39 Low=3717.74 Range=$136.65
+2026-12-10 08:12:27,512 [INFO] S1: Asian range built | High=3854.39 Low=3717.74 Range=$136.65
+2026-12-10 08:13:29,417 [INFO] S1: Asian range built | High=3854.39 Low=3717.74 Range=$136.65
+2026-12-10 08:14:31,381 [INFO] S1: Asian range built | High=3854.39 Low=3717.74 Range=$136.65
+2026-12-10 08:15:33,310 [INFO] S1: Asian range built | High=3854.39 Low=3717.74 Range=$136.65
+2026-12-10 08:16:35,214 [INFO] S1: Asian range built | High=3854.39 Low=3717.74 Range=$136.65
+2026-12-10 08:17:37,109 [INFO] S1: Asian range built | High=3854.39 Low=3717.74 Range=$136.65
+2026-12-10 08:18:05,783 [WARNING] News calendar fetch failed: 404 Client Error: Not Found for url: https://api.twelvedata.com/economic_calendar?apikey=7f583a715cb14117826f85541da23fdf&start_date=2026-12-10&end_date=2026-12-10&importance=high — trading allowed
+2026-12-10 08:18:05,784 [INFO] 📰 News calendar refreshed — 0 events today
+2026-12-10 08:18:39,048 [INFO] S1: Asian range built | High=3854.39 Low=3717.74 Range=$136.65
+2026-12-10 08:19:40,957 [INFO] S1: Asian range built | High=3854.39 Low=3717.74 Range=$136.65
+2026-12-10 08:20:42,861 [INFO] S1: Asian range built | High=3854.39 Low=3717.74 Range=$136.65
+2026-12-10 08:21:44,739 [INFO] S1: Asian range built | High=3854.39 Low=3717.74 Range=$136.65
+2026-12-10 08:22:46,750 [INFO] S1: Asian range built | High=3854.39 Low=3717.74 Range=$136.65
+2026-12-10 08:23:48,681 [INFO] S1: Asian range built | High=3854.39 Low=3717.74 Range=$136.65
+2026-12-10 08:24:50,588 [INFO] S1: Asian range built | High=3854.39 Low=3717.74 Range=$136.65
+2026-12-10 08:25:52,507 [INFO] S1: Asian range built | High=3854.39 Low=3717.74 Range=$136.65
+2026-12-10 08:26:54,553 [INFO] S1: Asian range built | High=3854.39 Low=3717.74 Range=$136.65
+2026-12-10 08:27:56,459 [INFO] S1: Asian range built | High=3854.39 Low=3717.74 Range=$136.65
+2026-12-10 08:28:58,345 [INFO] S1: Asian range built | High=3854.39 Low=3717.74 Range=$136.65
+2026-12-10 08:30:00,269 [INFO] S1: Asian range built | High=3854.39 Low=3717.74 Range=$136.65
+2026-12-10 08:31:02,144 [INFO] S1: Asian range built | High=3854.39 Low=3717.74 Range=$136.65
+2026-12-10 08:32:04,069 [INFO] S1: Asian range built | High=3854.39 Low=3717.74 Range=$136.65
+2026-12-10 08:33:06,007 [INFO] S1: Asian range built | High=3854.39 Low=3717.74 Range=$136.65
+2026-12-10 08:34:08,060 [INFO] S1: Asian range built | High=3854.39 Low=3717.74 Range=$136.65
+2026-12-10 08:35:09,945 [INFO] S1: Asian range built | High=3854.39 Low=3717.74 Range=$136.65
+2026-12-10 08:36:11,853 [INFO] S1: Asian range built | High=3854.39 Low=3717.74 Range=$136.65
+2026-12-10 08:37:13,771 [INFO] S1: Asian range built | High=3854.39 Low=3717.74 Range=$136.65
+2026-12-10 08:38:15,755 [INFO] S1: Asian range built | High=3854.39 Low=3717.74 Range=$136.65
+2026-12-10 08:38:15,755 [INFO] 🎯 SIGNAL: S3_Silver_Bullet SELL | Silver Bullet: Bearish FVG retest in London window
+2026-12-10 08:38:15,755 [INFO]   Position size: equity=$53915 risk=$539 ATR=9.81 → 10.0oz
+2026-12-10 08:38:16,067 [INFO] ✅ TRADE OPENED | SELL 10.0oz XAUUSD | SL=3786.01 TP=3741.89 | S3_Silver_Bullet
+2026-12-10 08:38:16,067 [INFO] ✅ TRADE OPENED | S3_Silver_Bullet SELL 10.0oz @ $3771.30 | SL=$3786.01 TP1=$3749.24 TP2=$3741.89
+2026-12-10 08:54:17,029 [WARNING] ⏱ Timeout GET /markets/GOLD (attempt 1) — retry in 2s
+2026-12-10 08:54:39,656 [WARNING] ⏱ Timeout GET /accounts (attempt 1) — retry in 2s
+2026-12-10 08:54:59,492 [WARNING] ⏱ Timeout GET /accounts (attempt 1) — retry in 2s
+2026-12-10 08:55:10,936 [ERROR] ❌ GET /accounts failed (attempt 1): 502 Server Error: Bad Gateway for url: https://demo-api-capital.backend-capital.com/api/v1/accounts
+2026-12-10 08:55:18,728 [ERROR] ❌ GET /accounts failed (attempt 1): 502 Server Error: Bad Gateway for url: https://demo-api-capital.backend-capital.com/api/v1/accounts
+2026-12-10 08:55:21,295 [ERROR] ❌ GET /accounts failed (attempt 1): 502 Server Error: Bad Gateway for url: https://demo-api-capital.backend-capital.com/api/v1/accounts
+2026-12-10 08:55:23,527 [ERROR] ❌ GET /accounts failed (attempt 2): 502 Server Error: Bad Gateway for url: https://demo-api-capital.backend-capital.com/api/v1/accounts
+2026-12-10 09:18:07,752 [WARNING] News calendar fetch failed: 404 Client Error: Not Found for url: https://api.twelvedata.com/economic_calendar?apikey=7f583a715cb14117826f85541da23fdf&start_date=2026-12-10&end_date=2026-12-10&importance=high — trading allowed
+2026-12-10 09:18:07,753 [INFO] 📰 News calendar refreshed — 0 events today
+2026-12-10 10:18:10,378 [WARNING] News calendar fetch failed: 404 Client Error: Not Found for url: https://api.twelvedata.com/economic_calendar?apikey=7f583a715cb14117826f85541da23fdf&start_date=2026-12-10&end_date=2026-12-10&importance=high — trading allowed
+2026-12-10 10:18:10,379 [INFO] 📰 News calendar refreshed — 0 events today
+2026-12-10 10:47:02,091 [INFO] 🔄 Session expiring — refreshing...
+2026-12-10 10:47:02,470 [INFO] ✅ Capital.com session created

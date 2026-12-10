@@ -2535,7 +2535,18 @@
       "gain_loss_ratio": 0.6
     }
   },
-  "open_trade": null,
-  "equity": 53915.23,
-  "timestamp": "2026-12-10T10:10:15.226719+05:30"
+  "open_trade": {
+    "deal_id": "o_8f693063-eb15-4bf0-b6e6-24f5ea60690d",
+    "strategy": "S3_Silver_Bullet",
+    "direction": "SELL",
+    "entry": 3771.3,
+    "sl": 3786.01,
+    "tp1": 3749.24,
+    "tp2": 3741.89,
+    "size": 10.0,
+    "open_time": "2026-12-10T14:08:16.067774+05:30",
+    "tp1_hit": false
+  },
+  "equity": 51961.37,
+  "timestamp": "2026-12-10T16:36:55.585093+05:30"
 }
