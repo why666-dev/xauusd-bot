@@ -2217,13 +2217,13 @@
     },
     "S3_Silver_Bullet": {
       "name": "S3_Silver_Bullet",
-      "trades": 16,
-      "wins": 5,
+      "trades": 17,
+      "wins": 6,
       "losses": 11,
-      "gross_pnl": -113585.0000000023,
-      "net_pnl": -113585.8000000023,
-      "commission": 0.8000000000000002,
-      "max_win": 19919.94999999962,
+      "gross_pnl": -4980.000000002285,
+      "net_pnl": -4980.8500000022905,
+      "commission": 0.8500000000000002,
+      "max_win": 108604.95000000001,
       "max_loss": -34575.04999999982,
       "trade_history": [
         {
@@ -2529,24 +2529,32 @@
           "net_pnl": -18775.05,
           "result": "LOSS",
           "reason": ""
+        },
+        {
+          "date": "2026-12-11",
+          "time_ist": "06:17:06",
+          "strategy": "S3_Silver_Bullet",
+          "direction": "SELL",
+          "entry": 3771.3,
+          "sl": 3786.01,
+          "tp1": 3749.24,
+          "tp2": 3741.89,
+          "size": 10.0,
+          "exit_price": 3662.7,
+          "exit_time": "06:17:06",
+          "gross_pnl": 108605.0,
+          "rr_achieved": 7.38,
+          "commission": 0.05,
+          "net_pnl": 108604.95,
+          "result": "WIN",
+          "reason": ""
         }
       ],
-      "hit_ratio": 31.2,
-      "gain_loss_ratio": 0.6
+      "hit_ratio": 35.3,
+      "gain_loss_ratio": 1.77
     }
   },
-  "open_trade": {
-    "deal_id": "o_8f693063-eb15-4bf0-b6e6-24f5ea60690d",
-    "strategy": "S3_Silver_Bullet",
-    "direction": "SELL",
-    "entry": 3771.3,
-    "sl": 3786.01,
-    "tp1": 3749.24,
-    "tp2": 3741.89,
-    "size": 10.0,
-    "open_time": "2026-12-10T14:08:16.067774+05:30",
-    "tp1_hit": false
-  },
-  "equity": 51961.37,
-  "timestamp": "2026-12-10T16:36:55.585093+05:30"
+  "open_trade": null,
+  "equity": 53767.03,
+  "timestamp": "2026-12-11T12:06:52.959423+05:30"
 }

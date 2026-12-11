@@ -56213,3 +56213,380 @@
 2026-12-10 10:18:10,379 [INFO] 📰 News calendar refreshed — 0 events today
 2026-12-10 10:47:02,091 [INFO] 🔄 Session expiring — refreshing...
 2026-12-10 10:47:02,470 [INFO] ✅ Capital.com session created
+2026-12-11 00:47:03,258 [ERROR] ❌ Session creation failed (attempt 1): 429 Client Error:  for url: https://demo-api-capital.backend-capital.com/api/v1/session
+2026-12-11 00:47:03,259 [INFO]    Retrying in 2s...
+2026-12-11 00:47:05,663 [INFO] ✅ Capital.com session created
+2026-12-11 00:47:05,664 [INFO] ✅ Daily risk counters reset
+2026-12-11 00:47:05,664 [INFO] ✅ Weekly risk counters reset
+2026-12-11 00:47:05,664 [INFO] 🔄 Restored open trade: S3_Silver_Bullet SELL @ $3771.3
+2026-12-11 00:47:05,665 [INFO] ✅ State restored from xauusd_state.json (timestamp: 2026-12-10T16:36:55.585093+05:30)
+2026-12-11 00:47:06,033 [WARNING] ⚠️ Reconcile: open trade in state but NOT on broker — recording as closed
+2026-12-11 00:47:06,327 [INFO] Trade recorded | PnL=$108604.95 | Daily=1 | Daily PnL=$108604.95
+2026-12-11 00:47:06,550 [INFO] Excel ✅ S3_Silver_Bullet SELL | net=$108604.95 | result=WIN
+2026-12-11 00:47:06,550 [INFO] 📊 TRADE CLOSED | S3_Silver_Bullet SELL | Exit=$3662.70 | PnL=$108604.95 | WIN
+2026-12-11 00:47:06,556 [INFO] ✅ XAUUSDBot initialized — 3 strategies loaded
+2026-12-11 00:47:06,556 [INFO]    S1: Asian Range Breakout | S2: Goldmine | S3: Silver Bullet
+2026-12-11 00:47:06,556 [INFO] 🚀 XAUUSD Bot started — monitoring 3 strategies
+2026-12-11 00:47:06,556 [INFO]    Trading days: Tue/Wed/Thu | Session: 1:30 PM – 1:30 AM IST
+2026-12-11 00:47:06,556 [INFO] EOD watchdog + supervisor started
+2026-12-11 00:47:06,559 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5051
+ * Running on http://10.1.0.6:5051
+2026-12-11 00:47:06,559 [INFO] [33mPress CTRL+C to quit[0m
+2026-12-11 00:47:07,901 [WARNING] News calendar fetch failed: 404 Client Error: Not Found for url: https://api.twelvedata.com/economic_calendar?apikey=7f583a715cb14117826f85541da23fdf&start_date=2026-12-10&end_date=2026-12-10&importance=high — trading allowed
+2026-12-11 00:47:07,902 [INFO] 📰 News calendar refreshed — 0 events today
+2026-12-11 00:47:08,594 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 00:48:10,551 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 00:49:12,393 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 00:50:14,247 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 00:51:16,125 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 00:52:18,136 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 00:53:20,041 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 00:54:21,951 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 00:55:23,858 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 00:56:25,712 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 00:57:27,612 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 00:58:29,537 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 00:59:31,490 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 01:00:33,387 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 01:01:35,253 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 01:02:37,151 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 01:03:39,128 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 01:04:40,977 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 01:05:42,876 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 01:06:44,741 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 01:07:46,737 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 01:08:48,600 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 01:09:50,458 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 01:10:52,348 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 01:11:54,416 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 01:12:56,343 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 01:13:58,205 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 01:15:00,085 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 01:16:01,983 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 01:17:03,880 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 01:18:05,942 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 01:19:07,913 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 01:20:09,825 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 01:21:11,741 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 01:22:13,633 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 01:23:15,545 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 01:24:17,467 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 01:25:19,343 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 01:26:21,217 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 01:27:23,098 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 01:28:25,038 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 01:29:26,922 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 01:30:28,831 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 01:31:30,687 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 01:32:32,590 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 01:33:34,510 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 01:34:36,396 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 01:35:38,273 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 01:36:40,163 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 01:37:42,039 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 01:38:43,921 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 01:39:45,779 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 01:40:47,682 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 01:41:49,554 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 01:42:51,417 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 01:43:53,443 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 01:44:55,331 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 01:45:57,298 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 01:46:59,199 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 01:47:08,372 [WARNING] News calendar fetch failed: 404 Client Error: Not Found for url: https://api.twelvedata.com/economic_calendar?apikey=7f583a715cb14117826f85541da23fdf&start_date=2026-12-10&end_date=2026-12-10&importance=high — trading allowed
+2026-12-11 01:47:08,373 [INFO] 📰 News calendar refreshed — 0 events today
+2026-12-11 01:48:01,215 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 01:49:03,120 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 01:50:05,077 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 01:51:07,009 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 01:52:08,957 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 01:53:10,843 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 01:54:12,743 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 01:55:14,639 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 01:56:16,535 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 01:57:18,415 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 01:58:20,281 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 01:59:22,203 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 02:00:24,217 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 02:01:26,094 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 02:02:27,947 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 02:03:29,895 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 02:04:31,874 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 02:05:33,785 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 02:06:35,680 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 02:07:37,558 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 02:08:39,466 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 02:09:41,361 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 02:10:43,292 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 02:11:45,134 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 02:12:47,008 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 02:13:48,888 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 02:14:50,753 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 02:15:52,630 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 02:16:54,592 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 02:17:56,495 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 02:18:58,386 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 02:20:00,239 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 02:21:02,173 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 02:22:04,065 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 02:23:06,017 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 02:24:08,232 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 02:25:10,118 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 02:26:11,998 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 02:27:13,874 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 02:28:15,743 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 02:29:17,626 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 02:30:19,491 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 02:31:21,355 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 02:32:23,326 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 02:33:25,174 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 02:34:27,043 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 02:35:28,898 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 02:36:30,852 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 02:37:32,706 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 02:38:34,529 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 02:39:36,426 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 02:40:38,365 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 02:41:40,225 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 02:42:42,082 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 02:43:43,962 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 02:44:45,946 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 02:45:47,794 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 02:46:49,640 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 02:47:08,725 [WARNING] News calendar fetch failed: 404 Client Error: Not Found for url: https://api.twelvedata.com/economic_calendar?apikey=7f583a715cb14117826f85541da23fdf&start_date=2026-12-10&end_date=2026-12-10&importance=high — trading allowed
+2026-12-11 02:47:08,726 [INFO] 📰 News calendar refreshed — 0 events today
+2026-12-11 02:47:51,512 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 02:48:53,478 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 02:49:55,324 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 02:50:57,153 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 02:51:59,002 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 02:53:00,915 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 02:54:02,781 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 02:55:04,654 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 02:56:06,601 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 02:57:08,453 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 02:58:10,304 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 02:59:12,170 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 03:00:14,038 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 03:01:15,894 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 03:02:17,787 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 03:03:19,740 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 03:04:21,633 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 03:05:23,490 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 03:06:25,384 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 03:07:27,236 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 03:08:29,121 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 03:09:31,036 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 03:10:32,908 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 03:11:34,753 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 03:12:36,825 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 03:13:38,754 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 03:14:40,684 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 03:15:42,541 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 03:16:44,468 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 03:17:46,416 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 03:18:48,280 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 03:19:50,142 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 03:20:51,992 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 03:21:54,019 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 03:22:55,863 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 03:23:57,744 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 03:24:59,650 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 03:26:01,644 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 03:27:03,526 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 03:28:05,502 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 03:29:07,637 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 03:30:09,527 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 03:31:11,431 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 03:32:13,289 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 03:33:15,268 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 03:34:17,215 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 03:35:19,061 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 03:36:20,967 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 03:37:22,818 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 03:38:24,687 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 03:39:26,576 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 03:40:28,428 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 03:41:30,430 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 03:42:32,305 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 03:43:34,164 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 03:44:36,040 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 03:45:37,950 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 03:46:39,855 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 03:47:08,859 [WARNING] News calendar fetch failed: 404 Client Error: Not Found for url: https://api.twelvedata.com/economic_calendar?apikey=7f583a715cb14117826f85541da23fdf&start_date=2026-12-10&end_date=2026-12-10&importance=high — trading allowed
+2026-12-11 03:47:08,860 [INFO] 📰 News calendar refreshed — 0 events today
+2026-12-11 03:47:41,711 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 03:48:43,596 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 03:49:45,542 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 03:50:47,395 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 03:51:49,282 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 03:52:51,193 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 03:53:53,142 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 03:54:55,075 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 03:55:56,928 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 03:56:58,943 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 03:58:00,854 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 03:59:02,710 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 04:00:04,655 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 04:01:06,644 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 04:02:08,543 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 04:03:10,401 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 04:04:12,290 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 04:05:14,308 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 04:06:16,214 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 04:07:18,078 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 04:08:19,964 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 04:09:21,886 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 04:10:23,777 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 04:11:25,624 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 04:12:27,483 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 04:13:29,376 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 04:14:31,195 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 04:15:33,050 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 04:16:34,921 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 04:17:36,943 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 04:18:38,799 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 04:19:40,649 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 04:20:42,534 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 04:21:44,368 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 04:22:46,250 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 04:23:48,090 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 04:24:49,965 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 04:25:51,863 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 04:26:53,799 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 04:27:55,636 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 04:28:57,513 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 04:29:59,407 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 04:31:01,282 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 04:32:03,234 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 04:33:05,133 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 04:34:07,172 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 04:35:09,082 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 04:36:10,975 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 04:37:12,899 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 04:38:14,788 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 04:39:16,691 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 04:40:18,564 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 04:41:20,527 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 04:42:22,386 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 04:43:24,298 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 04:44:26,189 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 04:45:28,198 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 04:46:30,093 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 04:47:10,883 [WARNING] News calendar fetch failed: 404 Client Error: Not Found for url: https://api.twelvedata.com/economic_calendar?apikey=7f583a715cb14117826f85541da23fdf&start_date=2026-12-10&end_date=2026-12-10&importance=high — trading allowed
+2026-12-11 04:47:10,884 [INFO] 📰 News calendar refreshed — 0 events today
+2026-12-11 04:47:31,951 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 04:48:33,834 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 04:49:35,743 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 04:50:37,613 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 04:51:39,478 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 04:52:41,346 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 04:53:43,293 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 04:54:45,116 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 04:55:46,970 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 04:56:48,781 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 04:57:50,666 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 04:58:52,636 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 04:59:54,540 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Friday cutoff — no new trades after 7:30 PM ET
+2026-12-11 05:00:02,837 [WARNING] News calendar fetch failed: 404 Client Error: Not Found for url: https://api.twelvedata.com/economic_calendar?apikey=7f583a715cb14117826f85541da23fdf&start_date=2026-12-11&end_date=2026-12-11&importance=high — trading allowed
+2026-12-11 05:00:02,838 [INFO] 📰 News calendar refreshed — 0 events today
+2026-12-11 05:00:56,409 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Dead zone (10:30 IST) — low liquidity
+2026-12-11 05:01:58,328 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Dead zone (10:31 IST) — low liquidity
+2026-12-11 05:03:00,205 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Dead zone (10:32 IST) — low liquidity
+2026-12-11 05:04:02,137 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Dead zone (10:34 IST) — low liquidity
+2026-12-11 05:05:04,011 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Dead zone (10:35 IST) — low liquidity
+2026-12-11 05:06:05,917 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Dead zone (10:36 IST) — low liquidity
+2026-12-11 05:07:07,923 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Dead zone (10:37 IST) — low liquidity
+2026-12-11 05:08:09,789 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Dead zone (10:38 IST) — low liquidity
+2026-12-11 05:09:11,662 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Dead zone (10:39 IST) — low liquidity
+2026-12-11 05:10:13,535 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Dead zone (10:40 IST) — low liquidity
+2026-12-11 05:11:15,443 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Dead zone (10:41 IST) — low liquidity
+2026-12-11 05:12:17,331 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Dead zone (10:42 IST) — low liquidity
+2026-12-11 05:13:19,194 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Dead zone (10:43 IST) — low liquidity
+2026-12-11 05:14:21,056 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Dead zone (10:44 IST) — low liquidity
+2026-12-11 05:15:22,941 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Dead zone (10:45 IST) — low liquidity
+2026-12-11 05:16:24,848 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Dead zone (10:46 IST) — low liquidity
+2026-12-11 05:17:26,730 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Dead zone (10:47 IST) — low liquidity
+2026-12-11 05:18:28,657 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Dead zone (10:48 IST) — low liquidity
+2026-12-11 05:19:30,514 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Dead zone (10:49 IST) — low liquidity
+2026-12-11 05:20:32,369 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Dead zone (10:50 IST) — low liquidity
+2026-12-11 05:21:34,242 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Dead zone (10:51 IST) — low liquidity
+2026-12-11 05:22:36,104 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Dead zone (10:52 IST) — low liquidity
+2026-12-11 05:23:37,959 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Dead zone (10:53 IST) — low liquidity
+2026-12-11 05:24:39,863 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Dead zone (10:54 IST) — low liquidity
+2026-12-11 05:25:41,922 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Dead zone (10:55 IST) — low liquidity
+2026-12-11 05:26:43,812 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Dead zone (10:56 IST) — low liquidity
+2026-12-11 05:27:45,678 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Dead zone (10:57 IST) — low liquidity
+2026-12-11 05:28:47,546 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Dead zone (10:58 IST) — low liquidity
+2026-12-11 05:29:49,462 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Dead zone (10:59 IST) — low liquidity
+2026-12-11 05:30:51,351 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Dead zone (11:00 IST) — low liquidity
+2026-12-11 05:31:53,237 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Dead zone (11:01 IST) — low liquidity
+2026-12-11 05:32:55,094 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Dead zone (11:02 IST) — low liquidity
+2026-12-11 05:33:57,102 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Dead zone (11:03 IST) — low liquidity
+2026-12-11 05:34:59,012 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Dead zone (11:04 IST) — low liquidity
+2026-12-11 05:36:00,899 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Dead zone (11:06 IST) — low liquidity
+2026-12-11 05:37:02,789 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Dead zone (11:07 IST) — low liquidity
+2026-12-11 05:38:04,684 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Dead zone (11:08 IST) — low liquidity
+2026-12-11 05:39:06,719 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Dead zone (11:09 IST) — low liquidity
+2026-12-11 05:40:08,586 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Dead zone (11:10 IST) — low liquidity
+2026-12-11 05:41:10,453 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Dead zone (11:11 IST) — low liquidity
+2026-12-11 05:42:12,472 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Dead zone (11:12 IST) — low liquidity
+2026-12-11 05:43:14,365 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Dead zone (11:13 IST) — low liquidity
+2026-12-11 05:44:16,241 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Dead zone (11:14 IST) — low liquidity
+2026-12-11 05:45:18,130 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Dead zone (11:15 IST) — low liquidity
+2026-12-11 05:46:19,998 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Dead zone (11:16 IST) — low liquidity
+2026-12-11 05:47:21,897 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Dead zone (11:17 IST) — low liquidity
+2026-12-11 05:48:23,806 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Dead zone (11:18 IST) — low liquidity
+2026-12-11 05:49:25,695 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Dead zone (11:19 IST) — low liquidity
+2026-12-11 05:50:27,576 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Dead zone (11:20 IST) — low liquidity
+2026-12-11 05:51:29,464 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Dead zone (11:21 IST) — low liquidity
+2026-12-11 05:52:31,328 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Dead zone (11:22 IST) — low liquidity
+2026-12-11 05:53:33,192 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Dead zone (11:23 IST) — low liquidity
+2026-12-11 05:54:35,044 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Dead zone (11:24 IST) — low liquidity
+2026-12-11 05:55:36,923 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Dead zone (11:25 IST) — low liquidity
+2026-12-11 05:56:38,754 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Dead zone (11:26 IST) — low liquidity
+2026-12-11 05:57:40,641 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Dead zone (11:27 IST) — low liquidity
+2026-12-11 05:58:42,527 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Dead zone (11:28 IST) — low liquidity
+2026-12-11 05:59:44,413 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Dead zone (11:29 IST) — low liquidity
+2026-12-11 06:00:04,309 [WARNING] News calendar fetch failed: 404 Client Error: Not Found for url: https://api.twelvedata.com/economic_calendar?apikey=7f583a715cb14117826f85541da23fdf&start_date=2026-12-11&end_date=2026-12-11&importance=high — trading allowed
+2026-12-11 06:00:04,310 [INFO] 📰 News calendar refreshed — 0 events today
+2026-12-11 06:00:46,293 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Dead zone (11:30 IST) — low liquidity
+2026-12-11 06:01:48,137 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Dead zone (11:31 IST) — low liquidity
+2026-12-11 06:02:50,024 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Dead zone (11:32 IST) — low liquidity
+2026-12-11 06:03:51,901 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Dead zone (11:33 IST) — low liquidity
+2026-12-11 06:04:53,813 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Dead zone (11:34 IST) — low liquidity
+2026-12-11 06:05:55,699 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Dead zone (11:35 IST) — low liquidity
+2026-12-11 06:06:57,576 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Dead zone (11:36 IST) — low liquidity
+2026-12-11 06:07:59,452 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Dead zone (11:37 IST) — low liquidity
+2026-12-11 06:09:01,305 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Dead zone (11:39 IST) — low liquidity
+2026-12-11 06:10:03,325 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Dead zone (11:40 IST) — low liquidity
+2026-12-11 06:11:05,281 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Dead zone (11:41 IST) — low liquidity
+2026-12-11 06:12:07,248 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Dead zone (11:42 IST) — low liquidity
+2026-12-11 06:13:09,114 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Dead zone (11:43 IST) — low liquidity
+2026-12-11 06:14:11,174 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Dead zone (11:44 IST) — low liquidity
+2026-12-11 06:15:13,054 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Dead zone (11:45 IST) — low liquidity
+2026-12-11 06:16:07,607 [INFO] 🔄 Session expiring — refreshing...
+2026-12-11 06:16:08,005 [INFO] ✅ Capital.com session created
+2026-12-11 06:16:14,929 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Dead zone (11:46 IST) — low liquidity
+2026-12-11 06:17:16,825 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Dead zone (11:47 IST) — low liquidity
+2026-12-11 06:18:18,846 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Dead zone (11:48 IST) — low liquidity
+2026-12-11 06:19:20,757 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Dead zone (11:49 IST) — low liquidity
+2026-12-11 06:20:22,657 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Dead zone (11:50 IST) — low liquidity
+2026-12-11 06:21:24,515 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Dead zone (11:51 IST) — low liquidity
+2026-12-11 06:22:26,477 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Dead zone (11:52 IST) — low liquidity
+2026-12-11 06:23:28,344 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Dead zone (11:53 IST) — low liquidity
+2026-12-11 06:24:30,210 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Dead zone (11:54 IST) — low liquidity
+2026-12-11 06:25:32,092 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Dead zone (11:55 IST) — low liquidity
+2026-12-11 06:26:34,086 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Dead zone (11:56 IST) — low liquidity
+2026-12-11 06:27:35,969 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Dead zone (11:57 IST) — low liquidity
+2026-12-11 06:28:37,859 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Dead zone (11:58 IST) — low liquidity
+2026-12-11 06:29:39,723 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Dead zone (11:59 IST) — low liquidity
+2026-12-11 06:30:41,702 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Dead zone (12:00 IST) — low liquidity
+2026-12-11 06:31:43,553 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Dead zone (12:01 IST) — low liquidity
+2026-12-11 06:32:45,406 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Dead zone (12:02 IST) — low liquidity
+2026-12-11 06:33:47,284 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Dead zone (12:03 IST) — low liquidity
+2026-12-11 06:34:49,189 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Dead zone (12:04 IST) — low liquidity
+2026-12-11 06:35:51,083 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Dead zone (12:05 IST) — low liquidity
+2026-12-11 06:36:52,956 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Dead zone (12:06 IST) — low liquidity
