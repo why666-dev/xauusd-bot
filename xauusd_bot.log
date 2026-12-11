@@ -56590,3 +56590,373 @@
 2026-12-11 06:34:49,189 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Dead zone (12:04 IST) — low liquidity
 2026-12-11 06:35:51,083 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Dead zone (12:05 IST) — low liquidity
 2026-12-11 06:36:52,956 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Dead zone (12:06 IST) — low liquidity
+2026-12-11 07:20:25,104 [ERROR] ❌ Session creation failed (attempt 1): 429 Client Error:  for url: https://demo-api-capital.backend-capital.com/api/v1/session
+2026-12-11 07:20:25,104 [INFO]    Retrying in 2s...
+2026-12-11 07:20:27,466 [INFO] ✅ Capital.com session created
+2026-12-11 07:20:27,467 [INFO] ✅ Daily risk counters reset
+2026-12-11 07:20:27,467 [INFO] ✅ Weekly risk counters reset
+2026-12-11 07:20:27,468 [INFO] ✅ State restored from xauusd_state.json (timestamp: 2026-12-11T12:06:52.959423+05:30)
+2026-12-11 07:20:27,468 [INFO] ✅ XAUUSDBot initialized — 3 strategies loaded
+2026-12-11 07:20:27,468 [INFO]    S1: Asian Range Breakout | S2: Goldmine | S3: Silver Bullet
+2026-12-11 07:20:27,469 [INFO] 🚀 XAUUSD Bot started — monitoring 3 strategies
+2026-12-11 07:20:27,469 [INFO]    Trading days: Tue/Wed/Thu | Session: 1:30 PM – 1:30 AM IST
+2026-12-11 07:20:27,469 [INFO] EOD watchdog + supervisor started
+2026-12-11 07:20:27,472 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5051
+ * Running on http://10.1.0.15:5051
+2026-12-11 07:20:27,472 [INFO] [33mPress CTRL+C to quit[0m
+2026-12-11 07:20:29,237 [WARNING] News calendar fetch failed: 404 Client Error: Not Found for url: https://api.twelvedata.com/economic_calendar?apikey=7f583a715cb14117826f85541da23fdf&start_date=2026-12-11&end_date=2026-12-11&importance=high — trading allowed
+2026-12-11 07:20:29,237 [INFO] 📰 News calendar refreshed — 0 events today
+2026-12-11 07:20:29,505 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Dead zone (12:50 IST) — low liquidity
+2026-12-11 07:21:31,328 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Dead zone (12:51 IST) — low liquidity
+2026-12-11 07:22:33,097 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Dead zone (12:52 IST) — low liquidity
+2026-12-11 07:23:34,845 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Dead zone (12:53 IST) — low liquidity
+2026-12-11 07:24:36,602 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Dead zone (12:54 IST) — low liquidity
+2026-12-11 07:25:38,532 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Dead zone (12:55 IST) — low liquidity
+2026-12-11 07:26:40,262 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Dead zone (12:56 IST) — low liquidity
+2026-12-11 07:27:42,021 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Dead zone (12:57 IST) — low liquidity
+2026-12-11 07:28:43,806 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Dead zone (12:58 IST) — low liquidity
+2026-12-11 07:29:45,664 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Dead zone (12:59 IST) — low liquidity
+2026-12-11 07:30:47,453 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Dead zone (13:00 IST) — low liquidity
+2026-12-11 07:31:49,230 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Dead zone (13:01 IST) — low liquidity
+2026-12-11 07:32:51,017 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Dead zone (13:02 IST) — low liquidity
+2026-12-11 07:33:53,108 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Dead zone (13:03 IST) — low liquidity
+2026-12-11 07:34:54,981 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Dead zone (13:04 IST) — low liquidity
+2026-12-11 07:35:56,713 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Dead zone (13:05 IST) — low liquidity
+2026-12-11 07:36:58,468 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Dead zone (13:06 IST) — low liquidity
+2026-12-11 07:38:00,249 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Dead zone (13:07 IST) — low liquidity
+2026-12-11 07:39:02,128 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Dead zone (13:09 IST) — low liquidity
+2026-12-11 07:40:03,904 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Dead zone (13:10 IST) — low liquidity
+2026-12-11 07:41:05,695 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Dead zone (13:11 IST) — low liquidity
+2026-12-11 07:42:07,558 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Dead zone (13:12 IST) — low liquidity
+2026-12-11 07:43:09,352 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Dead zone (13:13 IST) — low liquidity
+2026-12-11 07:44:11,131 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Dead zone (13:14 IST) — low liquidity
+2026-12-11 07:45:12,933 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Dead zone (13:15 IST) — low liquidity
+2026-12-11 07:46:14,774 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Dead zone (13:16 IST) — low liquidity
+2026-12-11 07:47:16,566 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Dead zone (13:17 IST) — low liquidity
+2026-12-11 07:48:18,352 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Dead zone (13:18 IST) — low liquidity
+2026-12-11 07:49:20,148 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Dead zone (13:19 IST) — low liquidity
+2026-12-11 07:50:21,896 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Dead zone (13:20 IST) — low liquidity
+2026-12-11 07:51:23,677 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Dead zone (13:21 IST) — low liquidity
+2026-12-11 07:52:25,457 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Dead zone (13:22 IST) — low liquidity
+2026-12-11 07:53:27,242 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Dead zone (13:23 IST) — low liquidity
+2026-12-11 07:54:29,037 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Dead zone (13:24 IST) — low liquidity
+2026-12-11 07:55:30,820 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Dead zone (13:25 IST) — low liquidity
+2026-12-11 07:56:32,625 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Dead zone (13:26 IST) — low liquidity
+2026-12-11 07:57:34,391 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Dead zone (13:27 IST) — low liquidity
+2026-12-11 07:58:36,351 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Dead zone (13:28 IST) — low liquidity
+2026-12-11 07:59:38,144 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Dead zone (13:29 IST) — low liquidity
+2026-12-11 08:00:39,965 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 08:01:41,768 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 08:02:43,544 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 08:03:45,314 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 08:04:47,104 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 08:05:48,933 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 08:06:50,703 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 08:07:52,532 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 08:08:54,536 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 08:09:56,405 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 08:10:58,194 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 08:11:59,985 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 08:13:01,755 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 08:14:03,510 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 08:15:05,284 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 08:16:07,402 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 08:17:09,217 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 08:18:11,067 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 08:19:12,843 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 08:20:14,615 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 08:20:30,234 [WARNING] News calendar fetch failed: 404 Client Error: Not Found for url: https://api.twelvedata.com/economic_calendar?apikey=7f583a715cb14117826f85541da23fdf&start_date=2026-12-11&end_date=2026-12-11&importance=high — trading allowed
+2026-12-11 08:20:30,235 [INFO] 📰 News calendar refreshed — 0 events today
+2026-12-11 08:21:16,372 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 08:22:18,309 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 08:23:20,102 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 08:24:21,881 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 08:25:23,678 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 08:26:25,567 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 08:27:27,390 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 08:28:29,143 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 08:29:30,912 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 08:30:32,706 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 08:31:34,493 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 08:32:36,286 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 08:33:38,057 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 08:34:39,816 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 08:35:41,634 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 08:36:43,436 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 08:37:45,279 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 08:38:49,978 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 08:39:51,723 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 08:40:53,643 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 08:41:55,491 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 08:42:57,276 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 08:43:59,024 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 08:45:00,803 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 08:46:02,576 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 08:47:04,374 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 08:48:06,432 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 08:49:08,307 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 08:50:10,103 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 08:51:11,855 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 08:52:13,682 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 08:53:15,472 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 08:54:17,390 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 08:55:19,183 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 08:56:20,991 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 08:57:22,796 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 08:58:24,832 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 08:59:26,782 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 09:00:28,577 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 09:01:30,369 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 09:02:32,406 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 09:03:34,260 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 09:04:36,048 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 09:05:37,840 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 09:06:39,751 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 09:07:42,305 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 09:08:44,053 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 09:09:45,830 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 09:10:47,614 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 09:11:49,397 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 09:12:51,159 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 09:13:53,041 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 09:14:55,023 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 09:15:56,804 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 09:16:58,572 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 09:18:00,335 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 09:19:02,146 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 09:20:04,005 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 09:20:32,636 [WARNING] News calendar fetch failed: 404 Client Error: Not Found for url: https://api.twelvedata.com/economic_calendar?apikey=7f583a715cb14117826f85541da23fdf&start_date=2026-12-11&end_date=2026-12-11&importance=high — trading allowed
+2026-12-11 09:20:32,637 [INFO] 📰 News calendar refreshed — 0 events today
+2026-12-11 09:21:05,998 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 09:22:07,756 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 09:23:09,543 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 09:24:11,305 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 09:25:13,059 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 09:26:14,854 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 09:27:16,626 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 09:28:18,381 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 09:29:20,161 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 09:30:21,931 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 09:31:23,690 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 09:32:25,462 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 09:33:27,205 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 09:34:28,996 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 09:35:30,769 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 09:36:32,564 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 09:37:34,353 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 09:38:36,258 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 09:39:38,026 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 09:40:39,832 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 09:41:41,601 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 09:42:43,497 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 09:43:45,271 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 09:44:47,039 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 09:45:48,805 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 09:46:50,657 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 09:47:52,468 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 09:48:54,397 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 09:49:56,147 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 09:50:58,046 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 09:51:59,817 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 09:53:01,582 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 09:54:03,396 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 09:55:05,242 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 09:56:07,415 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 09:57:09,200 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 09:58:11,003 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 09:59:12,975 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 10:00:14,781 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 10:01:16,565 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 10:02:18,352 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 10:03:20,295 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 10:04:22,079 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 10:05:23,873 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 10:06:25,656 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 10:07:27,531 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 10:08:29,274 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 10:09:31,075 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 10:10:32,878 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 10:11:34,761 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 10:12:36,500 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 10:13:38,233 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 10:14:39,993 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 10:15:41,806 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 10:16:43,576 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 10:17:45,424 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 10:18:47,227 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 10:19:49,067 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 10:20:33,950 [WARNING] News calendar fetch failed: 404 Client Error: Not Found for url: https://api.twelvedata.com/economic_calendar?apikey=7f583a715cb14117826f85541da23fdf&start_date=2026-12-11&end_date=2026-12-11&importance=high — trading allowed
+2026-12-11 10:20:33,951 [INFO] 📰 News calendar refreshed — 0 events today
+2026-12-11 10:20:50,826 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 10:21:52,662 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 10:22:54,592 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 10:23:57,368 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 10:24:59,132 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 10:26:00,954 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 10:27:02,869 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 10:28:04,654 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 10:29:06,491 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 10:30:08,397 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 10:31:10,290 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 10:32:12,050 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 10:33:13,816 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 10:34:15,609 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 10:35:17,422 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 10:36:19,185 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 10:37:20,980 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 10:38:22,763 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 10:39:24,647 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 10:40:26,444 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 10:41:28,223 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 10:42:30,007 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 10:43:31,966 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 10:44:33,775 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 10:45:35,569 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 10:46:37,357 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 10:47:39,176 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 10:48:40,980 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 10:49:42,785 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 10:50:44,574 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 10:51:46,446 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 10:52:48,207 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 10:53:50,007 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 10:54:51,800 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 10:55:53,958 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 10:56:55,723 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 10:57:57,495 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 10:58:59,303 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 11:00:01,198 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 11:01:02,986 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 11:02:04,769 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 11:03:06,807 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 11:04:08,613 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 11:05:10,410 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 11:06:12,186 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 11:07:13,950 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 11:08:15,686 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 11:09:17,444 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 11:10:19,226 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 11:11:21,015 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 11:12:22,775 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 11:13:24,521 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 11:14:26,273 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 11:15:28,050 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 11:16:29,853 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 11:17:31,603 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 11:18:33,387 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 11:19:35,479 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 11:20:35,081 [WARNING] News calendar fetch failed: 404 Client Error: Not Found for url: https://api.twelvedata.com/economic_calendar?apikey=7f583a715cb14117826f85541da23fdf&start_date=2026-12-11&end_date=2026-12-11&importance=high — trading allowed
+2026-12-11 11:20:35,083 [INFO] 📰 News calendar refreshed — 0 events today
+2026-12-11 11:20:37,235 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 11:21:39,039 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 11:22:40,808 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 11:23:42,567 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 11:24:44,327 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 11:25:46,112 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 11:26:47,891 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 11:27:49,715 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 11:28:51,483 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 11:29:53,371 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 11:30:55,310 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 11:31:57,163 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 11:32:58,940 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 11:34:00,734 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 11:35:02,524 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 11:36:04,442 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 11:37:06,253 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 11:38:08,114 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 11:39:09,936 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 11:40:11,745 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 11:41:13,571 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 11:42:15,371 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 11:43:17,142 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 11:44:19,085 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 11:45:20,935 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 11:46:22,701 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 11:47:24,480 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 11:48:26,440 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 11:49:28,205 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 11:50:29,963 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 11:51:31,736 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 11:52:33,651 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 11:53:35,439 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 11:54:37,227 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 11:55:39,014 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 11:56:40,798 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 11:57:42,597 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 11:58:44,390 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 11:59:46,168 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 12:00:47,981 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 12:01:49,819 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 12:02:51,628 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 12:03:53,533 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 12:04:55,310 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 12:05:57,111 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 12:06:58,887 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 12:08:00,863 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 12:09:02,649 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 12:10:04,433 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 12:11:06,401 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 12:12:08,597 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 12:13:10,428 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 12:14:12,225 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 12:15:14,004 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 12:16:15,833 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 12:17:17,651 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 12:18:19,430 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 12:19:21,206 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 12:20:23,185 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 12:20:35,980 [WARNING] News calendar fetch failed: 404 Client Error: Not Found for url: https://api.twelvedata.com/economic_calendar?apikey=7f583a715cb14117826f85541da23fdf&start_date=2026-12-11&end_date=2026-12-11&importance=high — trading allowed
+2026-12-11 12:20:35,981 [INFO] 📰 News calendar refreshed — 0 events today
+2026-12-11 12:21:24,955 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 12:22:26,712 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 12:23:28,498 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 12:24:30,372 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 12:25:32,217 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 12:26:33,984 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 12:27:35,771 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 12:28:37,593 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 12:29:39,352 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 12:30:41,147 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 12:31:42,960 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 12:32:44,776 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 12:33:46,560 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 12:34:48,303 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 12:35:50,057 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 12:36:51,868 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 12:37:53,619 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 12:38:55,392 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 12:39:57,136 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 12:40:59,029 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 12:42:00,805 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 12:43:02,576 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 12:44:04,354 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 12:45:06,400 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 12:46:08,365 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 12:47:10,150 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 12:48:11,994 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 12:49:13,861 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 12:49:29,087 [INFO] 🔄 Session expiring — refreshing...
+2026-12-11 12:49:29,519 [INFO] ✅ Capital.com session created
+2026-12-11 12:50:15,635 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 12:51:17,424 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 12:52:19,228 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 12:53:21,076 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 12:54:22,846 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 12:55:24,617 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 12:56:26,654 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 12:57:28,441 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 12:58:30,223 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 12:59:31,998 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 13:00:34,078 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 13:01:35,933 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 13:02:37,733 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 13:03:39,506 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 13:04:41,387 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 13:05:43,159 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 13:06:44,943 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 13:07:46,689 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 13:08:48,524 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-11 13:09:50,324 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
