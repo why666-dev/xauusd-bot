@@ -2554,7 +2554,18 @@
       "gain_loss_ratio": 1.77
     }
   },
-  "open_trade": null,
-  "equity": 53767.03,
-  "timestamp": "2026-12-11T18:39:50.328889+05:30"
+  "open_trade": {
+    "deal_id": "o_3b89a464-a5db-492e-8e62-bd436dd49cb6",
+    "strategy": "S1_Asian_Breakout",
+    "direction": "SELL",
+    "entry": 3670.24,
+    "sl": 3680.41,
+    "tp1": 3654.99,
+    "tp2": 3649.91,
+    "size": 10.0,
+    "open_time": "2026-12-16T13:56:21.208500+05:30",
+    "tp1_hit": false
+  },
+  "equity": 50303.49,
+  "timestamp": "2026-12-16T14:36:35.682394+05:30"
 }
