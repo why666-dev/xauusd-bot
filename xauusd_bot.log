@@ -57902,3 +57902,151 @@
 2026-12-17 20:29:23,991 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Outside trading window (01:59 IST)
 2026-12-17 20:30:27,156 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Outside trading window (02:00 IST)
 2026-12-17 20:31:30,307 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Outside trading window (02:01 IST)
+2026-12-22 15:21:47,505 [ERROR] ❌ Session creation failed (attempt 1): 429 Client Error:  for url: https://demo-api-capital.backend-capital.com/api/v1/session
+2026-12-22 15:21:47,505 [INFO]    Retrying in 2s...
+2026-12-22 15:21:49,788 [INFO] ✅ Capital.com session created
+2026-12-22 15:21:49,789 [INFO] ✅ Daily risk counters reset
+2026-12-22 15:21:49,789 [INFO] ✅ Weekly risk counters reset
+2026-12-22 15:21:49,790 [INFO] ✅ State restored from xauusd_state.json (timestamp: 2026-12-18T02:01:30.310080+05:30)
+2026-12-22 15:21:49,790 [INFO] ✅ XAUUSDBot initialized — 3 strategies loaded
+2026-12-22 15:21:49,790 [INFO]    S1: Asian Range Breakout | S2: Goldmine | S3: Silver Bullet
+2026-12-22 15:21:49,790 [INFO] 🚀 XAUUSD Bot started — monitoring 3 strategies
+2026-12-22 15:21:49,790 [INFO]    Trading days: Tue/Wed/Thu | Session: 1:30 PM – 1:30 AM IST
+2026-12-22 15:21:49,791 [INFO] EOD watchdog + supervisor started
+2026-12-22 15:21:49,794 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5051
+ * Running on http://10.1.0.29:5051
+2026-12-22 15:21:49,794 [INFO] [33mPress CTRL+C to quit[0m
+2026-12-22 15:21:51,803 [WARNING] News calendar fetch failed: 404 Client Error: Not Found for url: https://api.twelvedata.com/economic_calendar?apikey=7f583a715cb14117826f85541da23fdf&start_date=2026-12-22&end_date=2026-12-22&importance=high — trading allowed
+2026-12-22 15:21:51,804 [INFO] 📰 News calendar refreshed — 0 events today
+2026-12-22 15:21:52,587 [INFO] S1: Asian range built | High=3630.14 Low=3603.41 Range=$26.73
+2026-12-22 15:22:54,485 [INFO] S1: Asian range built | High=3630.14 Low=3603.41 Range=$26.73
+2026-12-22 15:23:56,883 [INFO] S1: Asian range built | High=3630.14 Low=3603.41 Range=$26.73
+2026-12-22 15:24:58,517 [INFO] S1: Asian range built | High=3630.14 Low=3603.41 Range=$26.73
+2026-12-22 15:25:59,888 [INFO] S1: Asian range built | High=3630.14 Low=3603.41 Range=$26.73
+2026-12-22 15:27:01,396 [INFO] S1: Asian range built | High=3630.14 Low=3603.41 Range=$26.73
+2026-12-22 15:28:02,657 [INFO] S1: Asian range built | High=3630.14 Low=3603.41 Range=$26.73
+2026-12-22 15:29:04,267 [INFO] S1: Asian range built | High=3630.14 Low=3603.41 Range=$26.73
+2026-12-22 15:30:06,140 [INFO] S1: Asian range built | High=3630.14 Low=3603.41 Range=$26.73
+2026-12-22 15:31:07,769 [INFO] S1: Asian range built | High=3630.14 Low=3603.41 Range=$26.73
+2026-12-22 15:32:09,622 [INFO] S1: Asian range built | High=3630.14 Low=3603.41 Range=$26.73
+2026-12-22 15:33:11,060 [INFO] S1: Asian range built | High=3630.14 Low=3603.41 Range=$26.73
+2026-12-22 15:34:12,796 [INFO] S1: Asian range built | High=3630.14 Low=3603.41 Range=$26.73
+2026-12-22 15:35:14,018 [INFO] S1: Asian range built | High=3630.14 Low=3603.41 Range=$26.73
+2026-12-22 15:36:15,657 [INFO] S1: Asian range built | High=3630.14 Low=3603.41 Range=$26.73
+2026-12-22 15:37:16,758 [INFO] S1: Asian range built | High=3630.14 Low=3603.41 Range=$26.73
+2026-12-22 15:38:18,021 [INFO] S1: Asian range built | High=3630.14 Low=3603.41 Range=$26.73
+2026-12-22 15:39:19,256 [INFO] S1: Asian range built | High=3630.14 Low=3603.41 Range=$26.73
+2026-12-22 15:40:20,773 [INFO] S1: Asian range built | High=3630.14 Low=3603.41 Range=$26.73
+2026-12-22 15:41:22,264 [INFO] S1: Asian range built | High=3630.14 Low=3603.41 Range=$26.73
+2026-12-22 15:42:23,719 [INFO] S1: Asian range built | High=3630.14 Low=3603.41 Range=$26.73
+2026-12-22 15:43:25,135 [INFO] S1: Asian range built | High=3630.14 Low=3603.41 Range=$26.73
+2026-12-22 15:44:28,218 [INFO] S1: Asian range built | High=3630.14 Low=3603.41 Range=$26.73
+2026-12-22 15:45:32,713 [INFO] S1: Asian range built | High=3630.14 Low=3603.41 Range=$26.73
+2026-12-22 15:46:34,304 [INFO] S1: Asian range built | High=3630.14 Low=3603.41 Range=$26.73
+2026-12-22 15:47:35,479 [INFO] S1: Asian range built | High=3630.14 Low=3603.41 Range=$26.73
+2026-12-22 15:48:37,244 [INFO] S1: Asian range built | High=3630.14 Low=3603.41 Range=$26.73
+2026-12-22 15:49:39,341 [INFO] S1: Asian range built | High=3630.14 Low=3603.41 Range=$26.73
+2026-12-22 15:50:41,298 [INFO] S1: Asian range built | High=3630.14 Low=3603.41 Range=$26.73
+2026-12-22 15:51:42,605 [INFO] S1: Asian range built | High=3630.14 Low=3603.41 Range=$26.73
+2026-12-22 15:52:43,871 [INFO] S1: Asian range built | High=3630.14 Low=3603.41 Range=$26.73
+2026-12-22 15:53:45,503 [INFO] S1: Asian range built | High=3630.14 Low=3603.41 Range=$26.73
+2026-12-22 15:53:45,503 [INFO] S2: Breakout SHORT detected below $3603.41 — waiting retest
+2026-12-22 15:53:45,503 [INFO] 🎯 SIGNAL: S1_Asian_Breakout SELL | 15M closed below Asian Low $3603.41
+2026-12-22 15:53:45,503 [INFO]   Position size: equity=$54651 risk=$547 ATR=10.67 → 10.0oz
+2026-12-22 15:53:45,705 [INFO] ✅ TRADE OPENED | SELL 10.0oz XAUUSD | SL=3618.78 TP=3570.78 | S1_Asian_Breakout
+2026-12-22 15:53:45,706 [INFO] ✅ TRADE OPENED | S1_Asian_Breakout SELL 10.0oz @ $3602.78 | SL=$3618.78 TP1=$3578.78 TP2=$3570.78
+2026-12-22 16:21:54,423 [WARNING] News calendar fetch failed: 404 Client Error: Not Found for url: https://api.twelvedata.com/economic_calendar?apikey=7f583a715cb14117826f85541da23fdf&start_date=2026-12-22&end_date=2026-12-22&importance=high — trading allowed
+2026-12-22 16:21:54,424 [INFO] 📰 News calendar refreshed — 0 events today
+2026-12-22 17:21:56,837 [WARNING] News calendar fetch failed: 404 Client Error: Not Found for url: https://api.twelvedata.com/economic_calendar?apikey=7f583a715cb14117826f85541da23fdf&start_date=2026-12-22&end_date=2026-12-22&importance=high — trading allowed
+2026-12-22 17:21:56,838 [INFO] 📰 News calendar refreshed — 0 events today
+2026-12-22 18:21:58,415 [WARNING] News calendar fetch failed: 404 Client Error: Not Found for url: https://api.twelvedata.com/economic_calendar?apikey=7f583a715cb14117826f85541da23fdf&start_date=2026-12-22&end_date=2026-12-22&importance=high — trading allowed
+2026-12-22 18:21:58,416 [INFO] 📰 News calendar refreshed — 0 events today
+2026-12-22 19:22:01,109 [WARNING] News calendar fetch failed: 404 Client Error: Not Found for url: https://api.twelvedata.com/economic_calendar?apikey=7f583a715cb14117826f85541da23fdf&start_date=2026-12-22&end_date=2026-12-22&importance=high — trading allowed
+2026-12-22 19:22:01,110 [INFO] 📰 News calendar refreshed — 0 events today
+2026-12-22 19:55:00,584 [INFO] 🏁 EOD: Closing all positions...
+2026-12-22 19:55:01,319 [INFO] ✅ TRADE CLOSED | deal_id=00000000-7cd2-978a-045d-b6340055311e
+2026-12-22 19:55:01,320 [INFO] Trade recorded | PnL=$7209.95 | Daily=1 | Daily PnL=$7209.95
+2026-12-22 19:55:01,520 [INFO] Excel ✅ S1_Asian_Breakout SELL | net=$7209.95 | result=WIN
+2026-12-22 19:55:01,520 [INFO] 📊 TRADE CLOSED | S1_Asian_Breakout SELL | Exit=$3595.57 | PnL=$7209.95 | WIN
+2026-12-22 19:55:01,527 [INFO] ✅ Daily risk counters reset
+2026-12-22 19:55:01,527 [INFO] ✅ EOD complete
+2026-12-22 19:56:01,117 [INFO] S1: Asian range built | High=3630.14 Low=3586.12 Range=$44.03
+2026-12-22 19:57:02,636 [INFO] S1: Asian range built | High=3630.14 Low=3586.12 Range=$44.03
+2026-12-22 19:58:03,875 [INFO] S1: Asian range built | High=3630.14 Low=3586.12 Range=$44.03
+2026-12-22 19:59:05,259 [INFO] S1: Asian range built | High=3630.14 Low=3586.12 Range=$44.03
+2026-12-22 20:00:06,924 [INFO] ⏸ Skipping: Outside trading window (01:30 IST)
+2026-12-22 20:01:08,303 [INFO] ⏸ Skipping: Outside trading window (01:31 IST)
+2026-12-22 20:02:09,527 [INFO] ⏸ Skipping: Outside trading window (01:32 IST)
+2026-12-22 20:03:10,749 [INFO] ⏸ Skipping: Outside trading window (01:33 IST)
+2026-12-22 20:04:12,354 [INFO] ⏸ Skipping: Outside trading window (01:34 IST)
+2026-12-22 20:05:13,740 [INFO] ⏸ Skipping: Outside trading window (01:35 IST)
+2026-12-22 20:06:15,452 [INFO] ⏸ Skipping: Outside trading window (01:36 IST)
+2026-12-22 20:07:17,103 [INFO] ⏸ Skipping: Outside trading window (01:37 IST)
+2026-12-22 20:08:18,830 [INFO] ⏸ Skipping: Outside trading window (01:38 IST)
+2026-12-22 20:09:20,314 [INFO] ⏸ Skipping: Outside trading window (01:39 IST)
+2026-12-22 20:10:21,718 [INFO] ⏸ Skipping: Outside trading window (01:40 IST)
+2026-12-22 20:11:23,406 [INFO] ⏸ Skipping: Outside trading window (01:41 IST)
+2026-12-22 20:12:24,854 [INFO] ⏸ Skipping: Outside trading window (01:42 IST)
+2026-12-22 20:13:26,454 [INFO] ⏸ Skipping: Outside trading window (01:43 IST)
+2026-12-22 20:14:28,024 [INFO] ⏸ Skipping: Outside trading window (01:44 IST)
+2026-12-22 20:15:29,698 [INFO] ⏸ Skipping: Outside trading window (01:45 IST)
+2026-12-22 20:16:32,378 [INFO] ⏸ Skipping: Outside trading window (01:46 IST)
+2026-12-22 20:17:34,719 [INFO] ⏸ Skipping: Outside trading window (01:47 IST)
+2026-12-22 20:18:36,416 [INFO] ⏸ Skipping: Outside trading window (01:48 IST)
+2026-12-22 20:19:38,029 [INFO] ⏸ Skipping: Outside trading window (01:49 IST)
+2026-12-22 20:20:39,494 [INFO] ⏸ Skipping: Outside trading window (01:50 IST)
+2026-12-22 20:21:40,850 [INFO] ⏸ Skipping: Outside trading window (01:51 IST)
+2026-12-22 20:22:02,411 [WARNING] News calendar fetch failed: 404 Client Error: Not Found for url: https://api.twelvedata.com/economic_calendar?apikey=7f583a715cb14117826f85541da23fdf&start_date=2026-12-22&end_date=2026-12-22&importance=high — trading allowed
+2026-12-22 20:22:02,412 [INFO] 📰 News calendar refreshed — 0 events today
+2026-12-22 20:22:42,076 [INFO] ⏸ Skipping: Outside trading window (01:52 IST)
+2026-12-22 20:23:43,725 [INFO] ⏸ Skipping: Outside trading window (01:53 IST)
+2026-12-22 20:24:46,304 [INFO] ⏸ Skipping: Outside trading window (01:54 IST)
+2026-12-22 20:25:47,624 [INFO] ⏸ Skipping: Outside trading window (01:55 IST)
+2026-12-22 20:26:49,773 [INFO] ⏸ Skipping: Outside trading window (01:56 IST)
+2026-12-22 20:27:51,348 [INFO] ⏸ Skipping: Outside trading window (01:57 IST)
+2026-12-22 20:28:52,958 [INFO] ⏸ Skipping: Outside trading window (01:58 IST)
+2026-12-22 20:29:54,531 [INFO] ⏸ Skipping: Outside trading window (01:59 IST)
+2026-12-22 20:30:56,388 [INFO] ⏸ Skipping: Outside trading window (02:00 IST)
+2026-12-22 20:31:57,693 [INFO] ⏸ Skipping: Outside trading window (02:01 IST)
+2026-12-22 20:32:59,269 [INFO] ⏸ Skipping: Outside trading window (02:02 IST)
+2026-12-22 20:34:00,937 [INFO] ⏸ Skipping: Outside trading window (02:04 IST)
+2026-12-22 20:35:02,957 [INFO] ⏸ Skipping: Outside trading window (02:05 IST)
+2026-12-22 20:36:04,466 [INFO] ⏸ Skipping: Outside trading window (02:06 IST)
+2026-12-22 20:37:06,088 [INFO] ⏸ Skipping: Outside trading window (02:07 IST)
+2026-12-22 20:38:09,261 [INFO] ⏸ Skipping: Outside trading window (02:08 IST)
+2026-12-22 20:39:10,532 [INFO] ⏸ Skipping: Outside trading window (02:09 IST)
+2026-12-22 20:40:11,808 [INFO] ⏸ Skipping: Outside trading window (02:10 IST)
+2026-12-22 20:41:13,014 [INFO] ⏸ Skipping: Outside trading window (02:11 IST)
+2026-12-22 20:42:14,420 [INFO] ⏸ Skipping: Outside trading window (02:12 IST)
+2026-12-22 20:43:15,833 [INFO] ⏸ Skipping: Outside trading window (02:13 IST)
+2026-12-22 20:44:17,197 [INFO] ⏸ Skipping: Outside trading window (02:14 IST)
+2026-12-22 20:45:18,434 [INFO] ⏸ Skipping: Outside trading window (02:15 IST)
+2026-12-22 20:46:19,896 [INFO] ⏸ Skipping: Outside trading window (02:16 IST)
+2026-12-22 20:47:21,371 [INFO] ⏸ Skipping: Outside trading window (02:17 IST)
+2026-12-22 20:48:22,734 [INFO] ⏸ Skipping: Outside trading window (02:18 IST)
+2026-12-22 20:49:24,161 [INFO] ⏸ Skipping: Outside trading window (02:19 IST)
+2026-12-22 20:50:25,830 [INFO] ⏸ Skipping: Outside trading window (02:20 IST)
+2026-12-22 20:50:51,007 [INFO] 🔄 Session expiring — refreshing...
+2026-12-22 20:50:51,262 [INFO] ✅ Capital.com session created
+2026-12-22 20:51:27,385 [INFO] ⏸ Skipping: Outside trading window (02:21 IST)
+2026-12-22 20:52:28,785 [INFO] ⏸ Skipping: Outside trading window (02:22 IST)
+2026-12-22 20:53:30,281 [INFO] ⏸ Skipping: Outside trading window (02:23 IST)
+2026-12-22 20:54:31,848 [INFO] ⏸ Skipping: Outside trading window (02:24 IST)
+2026-12-22 20:55:33,212 [INFO] ⏸ Skipping: Outside trading window (02:25 IST)
+2026-12-22 20:56:35,057 [INFO] ⏸ Skipping: Outside trading window (02:26 IST)
+2026-12-22 20:57:36,197 [INFO] ⏸ Skipping: Outside trading window (02:27 IST)
+2026-12-22 20:58:37,849 [INFO] ⏸ Skipping: Outside trading window (02:28 IST)
+2026-12-22 20:59:39,267 [INFO] ⏸ Skipping: Outside trading window (02:29 IST)
+2026-12-22 21:00:40,948 [INFO] ⏸ Skipping: Outside trading window (02:30 IST)
+2026-12-22 21:01:42,501 [INFO] ⏸ Skipping: Outside trading window (02:31 IST)
+2026-12-22 21:02:43,676 [INFO] ⏸ Skipping: Outside trading window (02:32 IST)
+2026-12-22 21:03:45,486 [INFO] ⏸ Skipping: Outside trading window (02:33 IST)
+2026-12-22 21:04:47,437 [INFO] ⏸ Skipping: Outside trading window (02:34 IST)
+2026-12-22 21:05:49,316 [INFO] ⏸ Skipping: Outside trading window (02:35 IST)
+2026-12-22 21:06:51,112 [INFO] ⏸ Skipping: Outside trading window (02:36 IST)
+2026-12-22 21:07:53,067 [INFO] ⏸ Skipping: Outside trading window (02:37 IST)
+2026-12-22 21:08:55,424 [INFO] ⏸ Skipping: Outside trading window (02:38 IST)
+2026-12-22 21:09:57,369 [INFO] ⏸ Skipping: Outside trading window (02:39 IST)
+2026-12-22 21:10:58,727 [INFO] ⏸ Skipping: Outside trading window (02:40 IST)

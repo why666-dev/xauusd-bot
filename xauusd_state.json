@@ -2,12 +2,12 @@
   "stats": {
     "S1_Asian_Breakout": {
       "name": "S1_Asian_Breakout",
-      "trades": 112,
-      "wins": 55,
+      "trades": 113,
+      "wins": 56,
       "losses": 57,
-      "gross_pnl": 264885.0000000002,
-      "net_pnl": 264879.40000000026,
-      "commission": 5.599999999999988,
+      "gross_pnl": 272095.00000000023,
+      "net_pnl": 272089.35000000027,
+      "commission": 5.649999999999988,
       "max_win": 60074.949999999815,
       "max_loss": -119440.05000000006,
       "trade_history": [
@@ -2138,10 +2138,29 @@
           "net_pnl": -1940.05,
           "result": "LOSS",
           "reason": ""
+        },
+        {
+          "date": "2026-12-23",
+          "time_ist": "01:25:01",
+          "strategy": "S1_Asian_Breakout",
+          "direction": "SELL",
+          "entry": 3602.78,
+          "sl": 3618.78,
+          "tp1": 3578.78,
+          "tp2": 3570.78,
+          "size": 10.0,
+          "exit_price": 3595.57,
+          "exit_time": "01:25:01",
+          "gross_pnl": 7210.0,
+          "rr_achieved": 0.45,
+          "commission": 0.05,
+          "net_pnl": 7209.95,
+          "result": "WIN",
+          "reason": ""
         }
       ],
-      "hit_ratio": 49.1,
-      "gain_loss_ratio": 1.37
+      "hit_ratio": 49.6,
+      "gain_loss_ratio": 1.36
     },
     "S2_Goldmine": {
       "name": "S2_Goldmine",
@@ -2612,6 +2631,6 @@
     }
   },
   "open_trade": null,
-  "equity": 54650.63,
-  "timestamp": "2026-12-18T02:01:30.310080+05:30"
+  "equity": 54724.93,
+  "timestamp": "2026-12-23T02:40:58.731251+05:30"
 }
