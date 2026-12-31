@@ -59026,3 +59026,278 @@
 2026-12-30 21:27:54,314 [INFO] ⏸ Skipping: Outside trading window (02:57 IST)
 2026-12-30 21:28:56,006 [INFO] ⏸ Skipping: Outside trading window (02:58 IST)
 2026-12-30 21:29:57,735 [INFO] ⏸ Skipping: Outside trading window (02:59 IST)
+2026-12-31 15:50:18,189 [ERROR] ❌ Session creation failed (attempt 1): 429 Client Error:  for url: https://demo-api-capital.backend-capital.com/api/v1/session
+2026-12-31 15:50:18,189 [INFO]    Retrying in 2s...
+2026-12-31 15:50:20,427 [INFO] ✅ Capital.com session created
+2026-12-31 15:50:20,428 [INFO] ✅ Daily risk counters reset
+2026-12-31 15:50:20,428 [INFO] ✅ Weekly risk counters reset
+2026-12-31 15:50:20,429 [INFO] ✅ State restored from xauusd_state.json (timestamp: 2026-12-31T02:59:57.738795+05:30)
+2026-12-31 15:50:20,429 [INFO] ✅ XAUUSDBot initialized — 3 strategies loaded
+2026-12-31 15:50:20,429 [INFO]    S1: Asian Range Breakout | S2: Goldmine | S3: Silver Bullet
+2026-12-31 15:50:20,430 [INFO] 🚀 XAUUSD Bot started — monitoring 3 strategies
+2026-12-31 15:50:20,430 [INFO]    Trading days: Tue/Wed/Thu | Session: 1:30 PM – 1:30 AM IST
+2026-12-31 15:50:20,431 [INFO] EOD watchdog + supervisor started
+2026-12-31 15:50:20,433 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5051
+ * Running on http://10.1.0.110:5051
+2026-12-31 15:50:20,433 [INFO] [33mPress CTRL+C to quit[0m
+2026-12-31 15:50:21,835 [WARNING] News calendar fetch failed: 404 Client Error: Not Found for url: https://api.twelvedata.com/economic_calendar?apikey=7f583a715cb14117826f85541da23fdf&start_date=2026-12-31&end_date=2026-12-31&importance=high — trading allowed
+2026-12-31 15:50:21,836 [INFO] 📰 News calendar refreshed — 0 events today
+2026-12-31 15:50:22,150 [INFO] S1: Asian range built | High=3569.59 Low=3509.24 Range=$60.35
+2026-12-31 15:51:24,226 [INFO] S1: Asian range built | High=3569.59 Low=3509.24 Range=$60.35
+2026-12-31 15:52:25,670 [INFO] S1: Asian range built | High=3569.59 Low=3509.24 Range=$60.35
+2026-12-31 15:53:27,033 [INFO] S1: Asian range built | High=3569.59 Low=3509.24 Range=$60.35
+2026-12-31 15:54:28,481 [INFO] S1: Asian range built | High=3569.59 Low=3509.24 Range=$60.35
+2026-12-31 15:55:29,821 [INFO] S1: Asian range built | High=3569.59 Low=3509.24 Range=$60.35
+2026-12-31 15:56:31,280 [INFO] S1: Asian range built | High=3569.59 Low=3509.24 Range=$60.35
+2026-12-31 15:57:32,706 [INFO] S1: Asian range built | High=3569.59 Low=3509.24 Range=$60.35
+2026-12-31 15:58:34,147 [INFO] S1: Asian range built | High=3569.59 Low=3509.24 Range=$60.35
+2026-12-31 15:59:35,496 [INFO] S1: Asian range built | High=3569.59 Low=3509.24 Range=$60.35
+2026-12-31 16:00:36,817 [INFO] S1: Asian range built | High=3569.59 Low=3509.24 Range=$60.35
+2026-12-31 16:01:38,378 [INFO] S1: Asian range built | High=3569.59 Low=3509.24 Range=$60.35
+2026-12-31 16:02:39,824 [INFO] S1: Asian range built | High=3569.59 Low=3509.24 Range=$60.35
+2026-12-31 16:03:41,354 [INFO] S1: Asian range built | High=3569.59 Low=3509.24 Range=$60.35
+2026-12-31 16:04:42,805 [INFO] S1: Asian range built | High=3569.59 Low=3509.24 Range=$60.35
+2026-12-31 16:05:44,281 [INFO] S1: Asian range built | High=3569.59 Low=3509.24 Range=$60.35
+2026-12-31 16:06:45,986 [INFO] S1: Asian range built | High=3569.59 Low=3509.24 Range=$60.35
+2026-12-31 16:07:47,379 [INFO] S1: Asian range built | High=3569.59 Low=3509.24 Range=$60.35
+2026-12-31 16:08:48,921 [INFO] S1: Asian range built | High=3569.59 Low=3509.24 Range=$60.35
+2026-12-31 16:09:50,352 [INFO] S1: Asian range built | High=3569.59 Low=3509.24 Range=$60.35
+2026-12-31 16:10:51,731 [INFO] S1: Asian range built | High=3569.59 Low=3509.24 Range=$60.35
+2026-12-31 16:11:53,126 [INFO] S1: Asian range built | High=3569.59 Low=3509.24 Range=$60.35
+2026-12-31 16:12:54,920 [INFO] S1: Asian range built | High=3569.59 Low=3509.24 Range=$60.35
+2026-12-31 16:13:56,369 [INFO] S1: Asian range built | High=3569.59 Low=3509.24 Range=$60.35
+2026-12-31 16:14:57,650 [INFO] S1: Asian range built | High=3569.59 Low=3509.24 Range=$60.35
+2026-12-31 16:15:59,220 [INFO] S1: Asian range built | High=3569.59 Low=3509.24 Range=$60.35
+2026-12-31 16:17:00,576 [INFO] S1: Asian range built | High=3569.59 Low=3509.24 Range=$60.35
+2026-12-31 16:18:01,979 [INFO] S1: Asian range built | High=3569.59 Low=3509.24 Range=$60.35
+2026-12-31 16:19:03,509 [INFO] S1: Asian range built | High=3569.59 Low=3509.24 Range=$60.35
+2026-12-31 16:20:04,756 [INFO] S1: Asian range built | High=3569.59 Low=3509.24 Range=$60.35
+2026-12-31 16:21:06,668 [INFO] S1: Asian range built | High=3569.59 Low=3509.24 Range=$60.35
+2026-12-31 16:22:08,433 [INFO] S1: Asian range built | High=3569.59 Low=3509.24 Range=$60.35
+2026-12-31 16:23:09,858 [INFO] S1: Asian range built | High=3569.59 Low=3509.24 Range=$60.35
+2026-12-31 16:24:11,409 [INFO] S1: Asian range built | High=3569.59 Low=3509.24 Range=$60.35
+2026-12-31 16:25:12,922 [INFO] S1: Asian range built | High=3569.59 Low=3509.24 Range=$60.35
+2026-12-31 16:26:14,320 [INFO] S1: Asian range built | High=3569.59 Low=3509.24 Range=$60.35
+2026-12-31 16:27:15,761 [INFO] S1: Asian range built | High=3569.59 Low=3509.24 Range=$60.35
+2026-12-31 16:28:17,032 [INFO] S1: Asian range built | High=3569.59 Low=3509.24 Range=$60.35
+2026-12-31 16:29:18,251 [INFO] S1: Asian range built | High=3569.59 Low=3509.24 Range=$60.35
+2026-12-31 16:30:19,614 [INFO] S1: Asian range built | High=3569.59 Low=3509.24 Range=$60.35
+2026-12-31 16:31:20,990 [INFO] S1: Asian range built | High=3569.59 Low=3509.24 Range=$60.35
+2026-12-31 16:32:22,464 [INFO] S1: Asian range built | High=3569.59 Low=3509.24 Range=$60.35
+2026-12-31 16:33:23,815 [INFO] S1: Asian range built | High=3569.59 Low=3509.24 Range=$60.35
+2026-12-31 16:34:24,951 [INFO] S1: Asian range built | High=3569.59 Low=3509.24 Range=$60.35
+2026-12-31 16:35:26,182 [INFO] S1: Asian range built | High=3569.59 Low=3509.24 Range=$60.35
+2026-12-31 16:36:27,542 [INFO] S1: Asian range built | High=3569.59 Low=3509.24 Range=$60.35
+2026-12-31 16:37:28,876 [INFO] S1: Asian range built | High=3569.59 Low=3509.24 Range=$60.35
+2026-12-31 16:38:30,467 [INFO] S1: Asian range built | High=3569.59 Low=3509.24 Range=$60.35
+2026-12-31 16:39:31,701 [INFO] S1: Asian range built | High=3569.59 Low=3509.24 Range=$60.35
+2026-12-31 16:40:32,997 [INFO] S1: Asian range built | High=3569.59 Low=3509.24 Range=$60.35
+2026-12-31 16:41:34,267 [INFO] S1: Asian range built | High=3569.59 Low=3509.24 Range=$60.35
+2026-12-31 16:42:35,742 [INFO] S1: Asian range built | High=3569.59 Low=3509.24 Range=$60.35
+2026-12-31 16:43:37,132 [INFO] S1: Asian range built | High=3569.59 Low=3509.24 Range=$60.35
+2026-12-31 16:44:38,782 [INFO] S1: Asian range built | High=3569.59 Low=3509.24 Range=$60.35
+2026-12-31 16:45:40,119 [INFO] S1: Asian range built | High=3569.59 Low=3509.24 Range=$60.35
+2026-12-31 16:46:41,479 [INFO] S1: Asian range built | High=3569.59 Low=3509.24 Range=$60.35
+2026-12-31 16:47:42,934 [INFO] S1: Asian range built | High=3569.59 Low=3509.24 Range=$60.35
+2026-12-31 16:48:44,343 [INFO] S1: Asian range built | High=3569.59 Low=3509.24 Range=$60.35
+2026-12-31 16:49:45,806 [INFO] S1: Asian range built | High=3569.59 Low=3509.24 Range=$60.35
+2026-12-31 16:50:23,076 [WARNING] News calendar fetch failed: 404 Client Error: Not Found for url: https://api.twelvedata.com/economic_calendar?apikey=7f583a715cb14117826f85541da23fdf&start_date=2026-12-31&end_date=2026-12-31&importance=high — trading allowed
+2026-12-31 16:50:23,077 [INFO] 📰 News calendar refreshed — 0 events today
+2026-12-31 16:50:46,967 [INFO] S1: Asian range built | High=3569.59 Low=3509.24 Range=$60.35
+2026-12-31 16:51:48,325 [INFO] S1: Asian range built | High=3569.59 Low=3509.24 Range=$60.35
+2026-12-31 16:52:49,765 [INFO] S1: Asian range built | High=3569.59 Low=3509.24 Range=$60.35
+2026-12-31 16:53:51,337 [INFO] S1: Asian range built | High=3569.59 Low=3509.24 Range=$60.35
+2026-12-31 16:54:52,948 [INFO] S1: Asian range built | High=3569.59 Low=3509.24 Range=$60.35
+2026-12-31 16:55:54,739 [INFO] S1: Asian range built | High=3569.59 Low=3509.24 Range=$60.35
+2026-12-31 16:56:56,567 [INFO] S1: Asian range built | High=3569.59 Low=3509.24 Range=$60.35
+2026-12-31 16:57:58,102 [INFO] S1: Asian range built | High=3569.59 Low=3509.24 Range=$60.35
+2026-12-31 16:58:59,739 [INFO] S1: Asian range built | High=3569.59 Low=3509.24 Range=$60.35
+2026-12-31 17:00:01,206 [INFO] S1: Asian range built | High=3569.59 Low=3509.24 Range=$60.35
+2026-12-31 17:01:02,433 [INFO] S1: Asian range built | High=3569.59 Low=3509.24 Range=$60.35
+2026-12-31 17:02:03,944 [INFO] S1: Asian range built | High=3569.59 Low=3509.24 Range=$60.35
+2026-12-31 17:03:05,583 [INFO] S1: Asian range built | High=3569.59 Low=3509.24 Range=$60.35
+2026-12-31 17:04:08,037 [INFO] S1: Asian range built | High=3569.59 Low=3509.24 Range=$60.35
+2026-12-31 17:05:09,669 [INFO] S1: Asian range built | High=3569.59 Low=3509.24 Range=$60.35
+2026-12-31 17:06:11,316 [INFO] S1: Asian range built | High=3569.59 Low=3509.24 Range=$60.35
+2026-12-31 17:07:12,999 [INFO] S1: Asian range built | High=3569.59 Low=3509.24 Range=$60.35
+2026-12-31 17:08:14,272 [INFO] S1: Asian range built | High=3569.59 Low=3509.24 Range=$60.35
+2026-12-31 17:09:15,694 [INFO] S1: Asian range built | High=3569.59 Low=3509.24 Range=$60.35
+2026-12-31 17:10:17,162 [INFO] S1: Asian range built | High=3569.59 Low=3509.24 Range=$60.35
+2026-12-31 17:11:18,455 [INFO] S1: Asian range built | High=3569.59 Low=3509.24 Range=$60.35
+2026-12-31 17:12:19,968 [INFO] S1: Asian range built | High=3569.59 Low=3509.24 Range=$60.35
+2026-12-31 17:13:21,402 [INFO] S1: Asian range built | High=3569.59 Low=3509.24 Range=$60.35
+2026-12-31 17:14:23,142 [INFO] S1: Asian range built | High=3569.59 Low=3509.24 Range=$60.35
+2026-12-31 17:15:24,601 [INFO] S1: Asian range built | High=3569.59 Low=3509.24 Range=$60.35
+2026-12-31 17:16:25,857 [INFO] S1: Asian range built | High=3569.59 Low=3509.24 Range=$60.35
+2026-12-31 17:17:27,387 [INFO] S1: Asian range built | High=3569.59 Low=3509.24 Range=$60.35
+2026-12-31 17:18:28,527 [INFO] S1: Asian range built | High=3569.59 Low=3509.24 Range=$60.35
+2026-12-31 17:19:30,284 [INFO] S1: Asian range built | High=3569.59 Low=3509.24 Range=$60.35
+2026-12-31 17:20:31,416 [INFO] S1: Asian range built | High=3569.59 Low=3509.24 Range=$60.35
+2026-12-31 17:21:32,607 [INFO] S1: Asian range built | High=3569.59 Low=3509.24 Range=$60.35
+2026-12-31 17:22:34,086 [INFO] S1: Asian range built | High=3569.59 Low=3509.24 Range=$60.35
+2026-12-31 17:23:35,560 [INFO] S1: Asian range built | High=3569.59 Low=3509.24 Range=$60.35
+2026-12-31 17:24:36,968 [INFO] S1: Asian range built | High=3569.59 Low=3509.24 Range=$60.35
+2026-12-31 17:25:38,584 [INFO] S1: Asian range built | High=3569.59 Low=3509.24 Range=$60.35
+2026-12-31 17:26:39,793 [INFO] S1: Asian range built | High=3569.59 Low=3509.24 Range=$60.35
+2026-12-31 17:27:41,413 [INFO] S1: Asian range built | High=3569.59 Low=3509.24 Range=$60.35
+2026-12-31 17:28:42,765 [INFO] S1: Asian range built | High=3569.59 Low=3509.24 Range=$60.35
+2026-12-31 17:29:44,074 [INFO] S1: Asian range built | High=3569.59 Low=3509.24 Range=$60.35
+2026-12-31 17:30:45,364 [INFO] S1: Asian range built | High=3569.59 Low=3509.24 Range=$60.35
+2026-12-31 17:31:46,706 [INFO] S1: Asian range built | High=3569.59 Low=3509.24 Range=$60.35
+2026-12-31 17:32:48,182 [INFO] S1: Asian range built | High=3569.59 Low=3509.24 Range=$60.35
+2026-12-31 17:33:49,609 [INFO] S1: Asian range built | High=3569.59 Low=3509.24 Range=$60.35
+2026-12-31 17:34:50,875 [INFO] S1: Asian range built | High=3569.59 Low=3509.24 Range=$60.35
+2026-12-31 17:35:52,375 [INFO] S1: Asian range built | High=3569.59 Low=3509.24 Range=$60.35
+2026-12-31 17:36:53,946 [INFO] S1: Asian range built | High=3569.59 Low=3509.24 Range=$60.35
+2026-12-31 17:37:55,209 [INFO] S1: Asian range built | High=3569.59 Low=3509.24 Range=$60.35
+2026-12-31 17:38:56,546 [INFO] S1: Asian range built | High=3569.59 Low=3509.24 Range=$60.35
+2026-12-31 17:39:58,105 [INFO] S1: Asian range built | High=3569.59 Low=3509.24 Range=$60.35
+2026-12-31 17:40:59,396 [INFO] S1: Asian range built | High=3569.59 Low=3509.24 Range=$60.35
+2026-12-31 17:42:00,971 [INFO] S1: Asian range built | High=3569.59 Low=3509.24 Range=$60.35
+2026-12-31 17:43:02,444 [INFO] S1: Asian range built | High=3569.59 Low=3509.24 Range=$60.35
+2026-12-31 17:44:03,930 [INFO] S1: Asian range built | High=3569.59 Low=3509.24 Range=$60.35
+2026-12-31 17:45:06,310 [INFO] S1: Asian range built | High=3569.59 Low=3509.24 Range=$60.35
+2026-12-31 17:46:09,438 [INFO] S1: Asian range built | High=3569.59 Low=3509.24 Range=$60.35
+2026-12-31 17:47:11,489 [INFO] S1: Asian range built | High=3569.59 Low=3509.24 Range=$60.35
+2026-12-31 17:48:12,750 [INFO] S1: Asian range built | High=3569.59 Low=3509.24 Range=$60.35
+2026-12-31 17:49:14,132 [INFO] S1: Asian range built | High=3569.59 Low=3509.24 Range=$60.35
+2026-12-31 17:50:15,751 [INFO] S1: Asian range built | High=3569.59 Low=3509.24 Range=$60.35
+2026-12-31 17:50:23,343 [WARNING] News calendar fetch failed: 404 Client Error: Not Found for url: https://api.twelvedata.com/economic_calendar?apikey=7f583a715cb14117826f85541da23fdf&start_date=2026-12-31&end_date=2026-12-31&importance=high — trading allowed
+2026-12-31 17:50:23,344 [INFO] 📰 News calendar refreshed — 0 events today
+2026-12-31 17:51:17,167 [INFO] S1: Asian range built | High=3569.59 Low=3509.24 Range=$60.35
+2026-12-31 17:52:18,391 [INFO] S1: Asian range built | High=3569.59 Low=3509.24 Range=$60.35
+2026-12-31 17:53:19,575 [INFO] S1: Asian range built | High=3569.59 Low=3509.24 Range=$60.35
+2026-12-31 17:54:20,783 [INFO] S1: Asian range built | High=3569.59 Low=3509.24 Range=$60.35
+2026-12-31 17:55:22,004 [INFO] S1: Asian range built | High=3569.59 Low=3509.24 Range=$60.35
+2026-12-31 17:56:23,291 [INFO] S1: Asian range built | High=3569.59 Low=3509.24 Range=$60.35
+2026-12-31 17:57:25,128 [INFO] S1: Asian range built | High=3569.59 Low=3509.24 Range=$60.35
+2026-12-31 17:58:26,730 [INFO] S1: Asian range built | High=3569.59 Low=3509.24 Range=$60.35
+2026-12-31 17:59:28,424 [INFO] S1: Asian range built | High=3569.59 Low=3509.24 Range=$60.35
+2026-12-31 18:00:29,882 [INFO] S1: Asian range built | High=3569.59 Low=3509.24 Range=$60.35
+2026-12-31 18:01:31,193 [INFO] S1: Asian range built | High=3577.41 Low=3509.24 Range=$68.16
+2026-12-31 18:02:32,495 [INFO] S1: Asian range built | High=3577.41 Low=3509.24 Range=$68.16
+2026-12-31 18:03:33,900 [INFO] S1: Asian range built | High=3577.41 Low=3509.24 Range=$68.16
+2026-12-31 18:03:33,901 [INFO] 🎯 SIGNAL: S1_Asian_Breakout BUY | 15M closed above Asian High $3577.41
+2026-12-31 18:03:33,901 [INFO]   Position size: equity=$54712 risk=$547 ATR=8.35 → 10.0oz
+2026-12-31 18:03:34,162 [INFO] ✅ TRADE OPENED | BUY 10.0oz XAUUSD | SL=3565.44 TP=3603.03 | S1_Asian_Breakout
+2026-12-31 18:03:34,162 [INFO] ✅ TRADE OPENED | S1_Asian_Breakout BUY 10.0oz @ $3577.97 | SL=$3565.44 TP1=$3596.76 TP2=$3603.03
+2026-12-31 18:50:23,706 [WARNING] News calendar fetch failed: 404 Client Error: Not Found for url: https://api.twelvedata.com/economic_calendar?apikey=7f583a715cb14117826f85541da23fdf&start_date=2026-12-31&end_date=2026-12-31&importance=high — trading allowed
+2026-12-31 18:50:23,707 [INFO] 📰 News calendar refreshed — 0 events today
+2026-12-31 19:50:24,855 [WARNING] News calendar fetch failed: 404 Client Error: Not Found for url: https://api.twelvedata.com/economic_calendar?apikey=7f583a715cb14117826f85541da23fdf&start_date=2026-12-31&end_date=2026-12-31&importance=high — trading allowed
+2026-12-31 19:50:24,856 [INFO] 📰 News calendar refreshed — 0 events today
+2026-12-31 19:55:00,930 [INFO] 🏁 EOD: Closing all positions...
+2026-12-31 19:55:01,425 [INFO] ✅ TRADE CLOSED | deal_id=00000000-7dfd-f11e-045d-b6340055311e
+2026-12-31 19:55:01,426 [INFO] Trade recorded | PnL=$-1000.05 | Daily=1 | Daily PnL=$-1000.05
+2026-12-31 19:55:01,644 [INFO] Excel ✅ S1_Asian_Breakout BUY | net=$-1000.05 | result=LOSS
+2026-12-31 19:55:01,644 [INFO] 📊 TRADE CLOSED | S1_Asian_Breakout BUY | Exit=$3576.97 | PnL=$-1000.05 | LOSS
+2026-12-31 19:55:01,651 [INFO] ✅ Daily risk counters reset
+2026-12-31 19:55:01,652 [INFO] ✅ EOD complete
+2026-12-31 19:55:15,801 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-31 19:56:17,393 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-31 19:57:18,776 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-31 19:58:20,381 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-31 19:59:21,733 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu
+2026-12-31 20:00:23,086 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Outside trading window (01:30 IST)
+2026-12-31 20:01:24,491 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Outside trading window (01:31 IST)
+2026-12-31 20:02:25,927 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Outside trading window (01:32 IST)
+2026-12-31 20:03:27,399 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Outside trading window (01:33 IST)
+2026-12-31 20:04:28,990 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Outside trading window (01:34 IST)
+2026-12-31 20:05:30,470 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Outside trading window (01:35 IST)
+2026-12-31 20:06:31,714 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Outside trading window (01:36 IST)
+2026-12-31 20:07:32,944 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Outside trading window (01:37 IST)
+2026-12-31 20:08:34,519 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Outside trading window (01:38 IST)
+2026-12-31 20:09:35,960 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Outside trading window (01:39 IST)
+2026-12-31 20:10:37,323 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Outside trading window (01:40 IST)
+2026-12-31 20:11:38,964 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Outside trading window (01:41 IST)
+2026-12-31 20:12:40,594 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Outside trading window (01:42 IST)
+2026-12-31 20:13:42,039 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Outside trading window (01:43 IST)
+2026-12-31 20:14:43,538 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Outside trading window (01:44 IST)
+2026-12-31 20:15:45,063 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Outside trading window (01:45 IST)
+2026-12-31 20:16:46,543 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Outside trading window (01:46 IST)
+2026-12-31 20:17:48,146 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Outside trading window (01:47 IST)
+2026-12-31 20:18:50,082 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Outside trading window (01:48 IST)
+2026-12-31 20:19:51,710 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Outside trading window (01:49 IST)
+2026-12-31 20:20:53,323 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Outside trading window (01:50 IST)
+2026-12-31 20:21:54,828 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Outside trading window (01:51 IST)
+2026-12-31 20:22:56,219 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Outside trading window (01:52 IST)
+2026-12-31 20:23:57,597 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Outside trading window (01:53 IST)
+2026-12-31 20:24:58,862 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Outside trading window (01:54 IST)
+2026-12-31 20:26:00,308 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Outside trading window (01:56 IST)
+2026-12-31 20:27:01,775 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Outside trading window (01:57 IST)
+2026-12-31 20:28:03,298 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Outside trading window (01:58 IST)
+2026-12-31 20:29:04,642 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Outside trading window (01:59 IST)
+2026-12-31 20:30:06,784 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Outside trading window (02:00 IST)
+2026-12-31 20:31:08,151 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Outside trading window (02:01 IST)
+2026-12-31 20:32:09,714 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Outside trading window (02:02 IST)
+2026-12-31 20:33:11,015 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Outside trading window (02:03 IST)
+2026-12-31 20:34:12,797 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Outside trading window (02:04 IST)
+2026-12-31 20:35:14,114 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Outside trading window (02:05 IST)
+2026-12-31 20:36:15,466 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Outside trading window (02:06 IST)
+2026-12-31 20:37:16,721 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Outside trading window (02:07 IST)
+2026-12-31 20:38:18,115 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Outside trading window (02:08 IST)
+2026-12-31 20:39:20,311 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Outside trading window (02:09 IST)
+2026-12-31 20:40:21,752 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Outside trading window (02:10 IST)
+2026-12-31 20:41:23,239 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Outside trading window (02:11 IST)
+2026-12-31 20:42:24,422 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Outside trading window (02:12 IST)
+2026-12-31 20:43:25,619 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Outside trading window (02:13 IST)
+2026-12-31 20:44:26,998 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Outside trading window (02:14 IST)
+2026-12-31 20:45:28,664 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Outside trading window (02:15 IST)
+2026-12-31 20:46:29,884 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Outside trading window (02:16 IST)
+2026-12-31 20:47:31,412 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Outside trading window (02:17 IST)
+2026-12-31 20:48:32,693 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Outside trading window (02:18 IST)
+2026-12-31 20:49:34,237 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Outside trading window (02:19 IST)
+2026-12-31 20:50:26,877 [WARNING] News calendar fetch failed: 404 Client Error: Not Found for url: https://api.twelvedata.com/economic_calendar?apikey=7f583a715cb14117826f85541da23fdf&start_date=2026-12-31&end_date=2026-12-31&importance=high — trading allowed
+2026-12-31 20:50:26,878 [INFO] 📰 News calendar refreshed — 0 events today
+2026-12-31 20:50:35,739 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Outside trading window (02:20 IST)
+2026-12-31 20:51:36,904 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Outside trading window (02:21 IST)
+2026-12-31 20:52:38,495 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Outside trading window (02:22 IST)
+2026-12-31 20:53:39,871 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Outside trading window (02:23 IST)
+2026-12-31 20:54:41,626 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Outside trading window (02:24 IST)
+2026-12-31 20:55:43,131 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Outside trading window (02:25 IST)
+2026-12-31 20:56:44,384 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Outside trading window (02:26 IST)
+2026-12-31 20:57:46,014 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Outside trading window (02:27 IST)
+2026-12-31 20:58:47,466 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Outside trading window (02:28 IST)
+2026-12-31 20:59:49,164 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Outside trading window (02:29 IST)
+2026-12-31 21:00:50,506 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Outside trading window (02:30 IST)
+2026-12-31 21:01:51,873 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Outside trading window (02:31 IST)
+2026-12-31 21:02:53,298 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Outside trading window (02:32 IST)
+2026-12-31 21:03:55,061 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Outside trading window (02:33 IST)
+2026-12-31 21:04:56,996 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Outside trading window (02:34 IST)
+2026-12-31 21:05:58,481 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Outside trading window (02:35 IST)
+2026-12-31 21:06:59,989 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Outside trading window (02:36 IST)
+2026-12-31 21:08:01,642 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Outside trading window (02:38 IST)
+2026-12-31 21:09:03,001 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Outside trading window (02:39 IST)
+2026-12-31 21:10:04,677 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Outside trading window (02:40 IST)
+2026-12-31 21:11:05,804 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Outside trading window (02:41 IST)
+2026-12-31 21:12:07,218 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Outside trading window (02:42 IST)
+2026-12-31 21:13:08,883 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Outside trading window (02:43 IST)
+2026-12-31 21:14:10,291 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Outside trading window (02:44 IST)
+2026-12-31 21:15:11,524 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Outside trading window (02:45 IST)
+2026-12-31 21:16:12,927 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Outside trading window (02:46 IST)
+2026-12-31 21:17:14,280 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Outside trading window (02:47 IST)
+2026-12-31 21:18:15,643 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Outside trading window (02:48 IST)
+2026-12-31 21:19:16,847 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Outside trading window (02:49 IST)
+2026-12-31 21:19:20,676 [INFO] 🔄 Session expiring — refreshing...
+2026-12-31 21:19:20,935 [INFO] ✅ Capital.com session created
+2026-12-31 21:20:18,169 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Outside trading window (02:50 IST)
+2026-12-31 21:21:19,289 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Outside trading window (02:51 IST)
+2026-12-31 21:22:20,580 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Outside trading window (02:52 IST)
+2026-12-31 21:23:21,870 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Outside trading window (02:53 IST)
+2026-12-31 21:24:23,075 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Outside trading window (02:54 IST)
+2026-12-31 21:25:24,807 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Outside trading window (02:55 IST)
+2026-12-31 21:26:25,930 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Outside trading window (02:56 IST)
+2026-12-31 21:27:27,191 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Outside trading window (02:57 IST)
+2026-12-31 21:28:28,514 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Outside trading window (02:58 IST)
+2026-12-31 21:29:29,980 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Outside trading window (02:59 IST)
+2026-12-31 21:30:31,667 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Outside trading window (03:00 IST)
+2026-12-31 21:31:33,192 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Outside trading window (03:01 IST)
+2026-12-31 21:32:34,572 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Outside trading window (03:02 IST)
+2026-12-31 21:33:36,027 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Outside trading window (03:03 IST)
+2026-12-31 21:34:37,460 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Outside trading window (03:04 IST)
+2026-12-31 21:35:38,830 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Outside trading window (03:05 IST)
+2026-12-31 21:36:40,200 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Outside trading window (03:06 IST)
+2026-12-31 21:37:41,777 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Outside trading window (03:07 IST)
+2026-12-31 21:38:43,481 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Outside trading window (03:08 IST)
+2026-12-31 21:39:44,714 [INFO] ⏸ Skipping: Skip Friday — best days are Tue/Wed/Thu | Outside trading window (03:09 IST)
